@@ -1,0 +1,15 @@
+{
+  "file": "src/papyrus_repair/topology.py",
+  "reason": "Normalize unsigned and narrow external Gap coordinates before padding, and assert matching lengths for the window bounds. No scoring or tuning change.",
+  "release_sha256": "2df1d72269b7edc032962a456189b991ebc094cc3232d2e32fdabf015a435bf0",
+  "changes": [
+    {
+      "original": "",
+      "release": "    def __post_init__(self):\n        # Window padding must never wrap narrow or unsigned coordinates.\n        p = np.asarray(self.points)\n        if p.dtype.kind not in \"iu\" or p.ndim != 2 or p.shape[1] != 3 or not len(p):\n            raise ValueError(\"Expected a nonempty N x 3 integer coordinate array.\")\n        if p.dtype.kind == \"u\" or p.dtype.itemsize < 4:\n            if p.max() > np.iinfo(np.intp).max:\n                raise ValueError(\"Coordinate exceeds platform index range.\")\n            p = p.astype(np.intp)\n        object.__setattr__(self, \"points\", p)\n\n"
+    },
+    {
+      "original": "        return tuple(slice(int(a), int(b)) for a, b in zip(start, stop)), start\n",
+      "release": "        return tuple(\n            slice(int(a), int(b)) for a, b in zip(start, stop, strict=True)\n        ), start\n"
+    }
+  ]
+}
