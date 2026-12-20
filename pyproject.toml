@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "papyrus-gap-repair"
+version = "1.0.0"
+description = "Review and repair small holes in 3D papyrus surface labels against aligned CT"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+dependencies = [
+  "numpy>=1.26,<3",
+  "scipy>=1.12,<2",
+  "tifffile>=2024.8.10",
+  "imagecodecs>=2024.6.1",
+  "connected-components-3d>=3.18,<5",
+]
+
+[project.optional-dependencies]
+zarr = ["zarr>=2.17,<3", "numcodecs>=0.12,<0.16"]
+bench = ["requests>=2.32", "matplotlib>=3.8", "pillow>=10"]
+test = ["pytest>=8", "scikit-image>=0.23"]
+
+[project.scripts]
+papyrus-repair = "papyrus_repair.cli:main"
+
+[project.urls]
+Source = "https://github.com/phantom755/papyrus-gap-repair"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+papyrus_repair = ["review.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "benchmarks"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","B","RUF059"]
+
