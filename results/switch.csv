@@ -1,0 +1,468 @@
+crop,kind,serial,center_zyx,corrupted,located,handles,reasons,slice2d_hits,slice2d_extra,slice2d_closed,cross2_hits,cross2_extra,cross2_closed,all_hits,all_extra,all_closed,geometry_hits,geometry_extra,geometry_closed,repair_hits,repair_extra,repair_closed,window_center_zyx
+sample_00588,puncture,1,96 213 47,43,1,1,,0,0,0,11,0,0,43,0,1,37,0,1,37,0,1,96 213 47
+sample_00588,puncture,2,134 202 76,57,1,1,,0,0,0,14,0,0,55,9,1,44,0,1,44,0,1,134 202 76
+sample_00588,puncture,3,162 196 114,51,1,1,"weak CT direction,scan and label directions disagree",0,0,0,15,0,0,48,6,1,43,0,1,0,0,0,162 196 114
+sample_00588,puncture,4,251 237 120,58,1,1,,0,0,0,13,0,0,58,1,1,46,0,1,46,0,1,251 237 120
+sample_00588,puncture,5,118 285 243,33,1,1,scan and label directions disagree,0,0,0,17,0,1,31,18,1,27,0,1,0,0,0,118 285 243
+sample_00588,puncture,6,286 250 152,65,1,1,scan and label directions disagree,0,0,0,6,0,0,55,9,1,51,1,1,0,0,0,286 250 152
+sample_00588,puncture,7,138 210 148,75,1,1,weak CT direction,0,0,0,11,0,0,69,16,1,60,0,1,0,0,0,138 210 148
+sample_00588,puncture,8,184 221 194,81,1,1,scan and label directions disagree,0,0,0,15,0,0,78,5,1,64,0,1,0,0,0,184 221 194
+sample_00588,puncture,9,270 249 213,54,1,1,,0,0,0,18,0,0,41,0,1,41,0,1,41,0,1,270 249 213
+sample_00588,puncture,10,108 209 106,61,1,1,,0,0,0,26,0,1,49,25,1,43,3,1,43,3,1,108 209 106
+sample_00588,bridges,1,174 264 196,368,1,1,"inconsistent sheet direction,scan and label directions disagree",0,0,0,0,2,0,0,36,1,0,0,0,0,0,0,173 257 199
+sample_00588,bridges,2,189 218 42,293,1,1,touches crop face,0,2,0,0,140,0,0,3998,1,0,0,0,0,0,0,190 213 43
+sample_00588,bridges,3,31 212 130,388,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,31 205 133
+sample_00588,bridges,4,157 192 54,735,1,1,"inconsistent sheet direction,weak CT direction,scan and label directions disagree,abnormally thick fill",0,0,0,0,67,0,0,283,1,0,0,0,0,0,0,158 185 55
+sample_00588,bridges,5,178 259 281,554,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,166,0,0,855,1,0,0,0,0,0,0,178 265 280
+sample_00588,bridges,6,72 207 112,525,1,1,"inconsistent sheet direction,weak CT direction,abnormally thick fill",0,1,0,0,152,1,0,783,1,0,0,0,0,0,0,73 212 109
+sample_00588,bridges,7,218 225 98,337,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,164,0,0,4663,1,0,0,0,0,0,0,218 230 97
+sample_00588,bridges,8,260 221 153,283,1,1,large region,0,0,0,0,140,0,0,8904,1,0,0,0,0,0,0,259 226 151
+sample_00588,bridges,9,253 221 68,562,1,1,"inconsistent sheet direction,abnormally thick fill",0,32,1,0,179,1,0,531,1,0,0,0,0,0,0,254 216 69
+sample_00588,bridges,10,208 258 279,572,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,118,0,0,3654,1,0,0,0,0,0,0,208 263 278
+sample_00233,puncture,1,255 98 228,56,1,1,,0,0,0,4,0,0,38,0,1,36,0,1,36,0,1,255 98 228
+sample_00233,puncture,2,98 97 226,47,1,1,,0,0,0,23,0,1,33,0,1,33,0,1,33,0,1,98 97 226
+sample_00233,puncture,3,78 28 205,63,1,1,scan and label directions disagree,0,0,0,8,0,0,34,1,1,34,0,1,0,0,0,78 28 205
+sample_00233,puncture,4,69 61 217,51,1,1,,0,0,0,10,0,0,42,4,1,40,0,1,40,0,1,69 61 217
+sample_00233,puncture,5,140 86 244,58,1,1,,0,0,0,15,0,0,47,0,1,43,0,1,43,0,1,140 86 244
+sample_00233,puncture,6,222 67 185,36,1,1,scan and label directions disagree,0,0,0,20,0,1,35,24,1,31,0,1,0,0,0,222 67 185
+sample_00233,puncture,7,47 168 253,63,1,1,,0,0,0,21,0,0,53,1,1,52,0,1,52,0,1,47 168 253
+sample_00233,puncture,8,135 181 273,40,1,1,,0,0,0,12,0,0,39,0,1,34,0,1,34,0,1,135 181 273
+sample_00233,puncture,9,29 54 198,58,1,1,,0,0,0,17,0,0,54,14,1,47,1,1,47,1,1,29 54 198
+sample_00233,puncture,10,133 25 260,50,1,1,,0,0,0,8,0,0,42,1,1,41,0,1,41,0,1,133 25 260
+sample_00233,bridges,1,270 28 175,281,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,3,0,0,90,0,0,501,1,0,0,0,0,0,0,271 31 169
+sample_00233,bridges,2,235 239 289,613,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,126,1,0,637,1,0,0,0,0,0,0,236 242 282
+sample_00233,bridges,3,148 144 243,401,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,0,0,0,150,0,0,958,1,0,0,0,0,0,0,147 141 248
+sample_00233,bridges,4,28 105 273,444,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,55,0,0,274,1,0,0,0,0,0,0,30 100 280
+sample_00233,bridges,5,100 234 275,398,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,108,0,0,712,1,0,0,0,0,0,0,100 239 269
+sample_00233,bridges,6,80 149 268,739,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,4,0,0,99,0,0,782,1,0,0,0,0,0,0,81 144 275
+sample_00233,bridges,7,201 96 202,310,1,1,"inconsistent sheet direction,abnormally thick fill",0,14,0,0,103,0,0,827,1,0,0,0,0,0,0,201 98 197
+sample_00233,bridges,8,94 64 192,532,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,2,0,0,175,0,0,2202,1,0,0,0,0,0,0,95 65 186
+sample_00233,bridges,9,218 178 264,244,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,218 175 269
+sample_00233,bridges,10,102 135 234,333,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,91,0,0,669,1,0,0,0,0,0,0,105 132 240
+sample_00256,puncture,1,105 287 221,37,1,1,,0,0,0,16,0,1,19,0,1,19,0,1,19,0,1,105 287 221
+sample_00256,puncture,2,174 34 283,72,1,1,scan and label directions disagree,0,0,0,8,0,0,58,0,1,53,0,1,0,0,0,174 34 283
+sample_00256,puncture,3,231 181 246,50,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,231 181 246
+sample_00256,puncture,4,136 168 241,49,1,1,,0,0,0,17,0,1,39,2,1,38,0,1,38,0,1,136 168 241
+sample_00256,puncture,5,44 187 286,59,1,1,,0,0,0,17,0,0,47,5,1,46,0,1,46,0,1,44 187 286
+sample_00256,puncture,6,69 234 259,44,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,69 234 259
+sample_00256,puncture,7,225 104 242,43,1,1,scan and label directions disagree,0,0,0,14,0,0,34,0,1,30,0,1,0,0,0,225 104 242
+sample_00256,puncture,8,103 239 244,50,1,1,scan and label directions disagree,0,0,0,17,0,0,33,0,1,33,0,1,0,0,0,103 239 244
+sample_00256,puncture,9,41 110 270,45,1,1,scan and label directions disagree,0,0,0,14,0,0,45,0,1,45,0,1,0,0,0,41 110 270
+sample_00256,puncture,10,163 258 280,56,1,1,,0,0,0,6,0,0,43,0,1,42,0,1,42,0,1,163 258 280
+sample_00256,bridges,1,80 159 265,652,1,1,"inconsistent sheet direction,abnormally thick fill",0,9,1,0,154,1,0,505,1,0,0,0,0,0,0,81 162 272
+sample_00256,bridges,2,234 205 178,1051,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,201,1,0,1181,1,0,0,0,0,0,0,239 208 185
+sample_00256,bridges,3,44 257 273,532,1,1,"inconsistent sheet direction,abnormally thick fill",0,1,0,0,61,0,0,220,1,0,0,0,0,0,0,43 260 281
+sample_00256,bridges,4,148 199 238,794,1,1,"inconsistent sheet direction,abnormally thick fill",0,21,1,0,159,0,0,416,1,0,0,0,0,0,0,148 197 230
+sample_00256,bridges,5,209 254 171,693,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,177,0,0,1056,1,0,0,0,0,0,0,207 251 166
+sample_00256,bridges,6,194 235 191,289,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,63,0,0,635,1,0,0,0,0,0,0,197 238 197
+sample_00256,bridges,7,142 123 262,1480,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,221,0,0,839,1,0,0,0,0,0,0,141 120 253
+sample_00256,bridges,8,41 288 257,629,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,188,0,0,682,1,0,0,0,0,0,0,42 286 250
+sample_00256,bridges,9,106 176 228,1237,1,1,scan and label directions disagree,0,0,0,0,28,1,0,30,1,0,28,1,0,0,0,109 178 237
+sample_00256,bridges,10,129 222 232,956,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,115,1,0,621,1,0,0,0,0,0,0,130 225 241
+sample_00071,puncture,1,47 117 118,43,1,1,,0,0,0,7,0,0,36,2,1,34,1,1,34,1,1,47 117 118
+sample_00071,puncture,2,223 267 95,62,1,1,,0,0,0,16,0,0,57,0,1,50,0,1,50,0,1,223 267 95
+sample_00071,puncture,3,132 98 248,37,1,1,,0,0,0,8,0,0,31,7,1,26,0,1,26,0,1,132 98 248
+sample_00071,puncture,4,249 27 280,68,1,1,,0,0,0,11,0,0,65,17,1,58,0,1,58,0,1,249 27 280
+sample_00071,puncture,5,146 51 215,77,1,1,,0,0,0,9,0,0,67,9,1,59,0,1,59,0,1,146 51 215
+sample_00071,puncture,6,41 247 118,53,1,1,,0,0,0,5,0,0,39,1,1,37,0,1,37,0,1,41 247 118
+sample_00071,puncture,7,59 91 250,50,1,1,,0,0,0,19,0,0,43,3,1,41,0,1,41,0,1,59 91 250
+sample_00071,puncture,8,226 225 166,58,1,1,scan and label directions disagree,0,0,0,7,0,0,42,2,1,42,1,1,0,0,0,226 225 166
+sample_00071,puncture,9,224 82 129,91,1,1,,0,0,0,6,0,0,61,4,1,57,0,1,57,0,1,224 82 129
+sample_00071,puncture,10,277 73 199,63,1,1,,0,0,0,16,0,0,62,20,1,57,3,1,57,3,1,277 73 199
+sample_00071,bridges,1,260 164 109,618,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,158,0,0,852,1,0,0,0,0,0,0,261 161 101
+sample_00071,bridges,2,129 37 272,218,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,96,1,0,630,1,0,0,0,0,0,0,129 40 276
+sample_00071,bridges,3,139 207 97,554,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,0,0,0,198,0,0,919,1,0,0,0,0,0,0,139 206 90
+sample_00071,bridges,4,280 100 156,543,1,1,large region,0,0,0,0,214,1,0,11420,1,0,0,0,0,0,0,281 98 152
+sample_00071,bridges,5,189 296 89,420,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,188 294 97
+sample_00071,bridges,6,192 59 255,897,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,123,0,0,787,1,0,0,0,0,0,0,193 63 262
+sample_00071,bridges,7,254 29 173,585,1,1,"inconsistent sheet direction,abnormally thick fill",0,2,0,0,158,0,0,930,1,0,0,0,0,0,0,252 32 178
+sample_00071,bridges,8,124 75 172,420,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,52,0,0,274,1,0,0,0,0,0,0,123 80 180
+sample_00071,bridges,9,34 37 188,372,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,48,0,0,271,1,0,0,0,0,0,0,35 42 193
+sample_00071,bridges,10,106 55 201,474,1,1,"inconsistent sheet direction,scan and label directions disagree",0,0,0,0,14,1,0,20,1,0,0,0,0,0,0,105 60 208
+sample_00554,puncture,1,109 134 139,85,1,1,,0,0,0,12,0,0,62,5,1,61,0,1,61,0,1,109 134 139
+sample_00554,puncture,2,96 226 291,50,1,1,,0,0,0,19,0,0,32,0,1,31,0,1,31,0,1,96 226 291
+sample_00554,puncture,3,75 195 276,55,1,1,,0,0,0,35,0,1,35,0,1,35,0,1,35,0,1,75 195 276
+sample_00554,puncture,4,83 165 171,41,1,1,,0,0,0,7,0,0,35,2,1,33,0,1,33,0,1,83 165 171
+sample_00554,puncture,5,262 206 223,38,1,1,,0,0,0,15,0,0,33,4,1,31,0,1,31,0,1,262 206 223
+sample_00554,puncture,6,157 85 117,37,1,1,,0,0,0,10,0,0,36,6,1,32,0,1,32,0,1,157 85 117
+sample_00554,puncture,7,285 191 206,72,1,1,,0,0,0,8,0,0,60,3,1,56,0,1,56,0,1,285 191 206
+sample_00554,puncture,8,261 226 285,43,1,1,,0,0,0,14,0,0,38,3,1,34,0,1,34,0,1,261 226 285
+sample_00554,puncture,9,29 93 50,47,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,29 93 50
+sample_00554,puncture,10,243 98 75,39,1,1,,0,0,0,11,0,0,26,0,1,26,0,1,26,0,1,243 98 75
+sample_00554,bridges,1,285 124 138,1146,1,1,"inconsistent sheet direction,abnormally thick fill",0,3,0,0,259,0,0,1187,1,0,0,0,0,0,0,284 117 143
+sample_00554,bridges,2,205 191 256,932,1,1,"inconsistent sheet direction,scan and label directions disagree",0,10,1,0,12,0,0,26,1,0,0,0,0,0,0,208 182 259
+sample_00554,bridges,3,293 147 168,391,1,1,"inconsistent sheet direction,abnormally thick fill",0,18,1,0,75,0,0,417,1,0,0,0,0,0,0,291 142 171
+sample_00554,bridges,4,43 56 22,607,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42 50 29
+sample_00554,bridges,5,33 224 291,911,1,1,"inconsistent sheet direction,abnormally thick fill",0,1,0,0,149,0,0,584,1,0,0,0,0,0,0,34 231 285
+sample_00554,bridges,6,263 138 153,948,1,1,"inconsistent sheet direction,scan and label directions disagree",0,14,1,0,20,1,0,42,1,0,0,0,0,0,0,263 131 159
+sample_00554,bridges,7,170 202 286,688,1,1,"inconsistent sheet direction,abnormally thick fill",0,2,0,0,99,1,0,525,1,0,0,0,0,0,0,170 210 281
+sample_00685,puncture,1,226 214 241,76,1,1,,0,0,0,6,0,0,69,0,1,63,0,1,63,0,1,226 214 241
+sample_00685,puncture,2,103 182 131,29,1,1,scan and label directions disagree,0,0,0,24,0,1,28,10,1,27,0,1,0,0,0,103 182 131
+sample_00685,puncture,3,193 209 279,90,1,1,,0,0,0,10,0,0,89,13,1,87,2,1,87,2,1,193 209 279
+sample_00685,puncture,4,172 209 52,36,1,1,scan and label directions disagree,0,0,0,11,0,0,34,1,1,32,0,1,0,0,0,172 209 52
+sample_00685,puncture,5,120 211 118,52,1,1,,0,0,0,19,0,0,52,3,1,49,0,1,49,0,1,120 211 118
+sample_00685,puncture,6,249 111 146,49,1,1,,0,0,0,9,0,0,31,2,1,30,0,1,30,0,1,249 111 146
+sample_00685,puncture,7,43 240 107,43,1,1,,0,0,0,14,0,0,40,4,1,34,0,1,34,0,1,43 240 107
+sample_00685,puncture,8,207 120 52,48,1,1,"weak CT direction,scan and label directions disagree",0,0,0,18,0,0,24,0,1,0,0,0,0,0,0,207 120 52
+sample_00685,puncture,9,65 162 288,73,1,1,,0,0,0,7,0,0,56,0,1,54,0,1,54,0,1,65 162 288
+sample_00685,puncture,10,70 164 83,41,1,1,scan and label directions disagree,0,0,0,14,0,0,39,8,1,35,1,1,0,0,0,70 164 83
+sample_00685,bridges,1,32 236 260,399,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,74,0,0,284,1,0,0,0,0,0,0,33 227 261
+sample_00685,bridges,2,289 166 192,340,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,291 170 188
+sample_00685,bridges,3,187 189 148,439,1,1,touches crop face,0,27,1,0,155,0,0,6245,1,0,0,0,0,0,0,184 184 149
+sample_00685,bridges,4,52 217 219,424,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,94,0,0,517,1,0,0,0,0,0,0,55 210 219
+sample_00685,bridges,5,155 206 168,671,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,338,1,0,2421,1,0,0,0,0,0,0,154 201 171
+sample_00685,bridges,6,85 234 277,1411,1,1,touches crop face,0,0,0,0,178,0,0,785,1,0,0,0,0,0,0,84 225 278
+sample_00685,bridges,7,285 147 162,613,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,286 150 159
+sample_00685,bridges,8,211 191 168,553,1,1,"inconsistent sheet direction,abnormally thick fill",0,8,0,0,154,0,0,7270,1,0,0,0,0,0,0,210 186 171
+sample_00685,bridges,9,80 206 150,541,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,2,0,0,63,1,0,257,1,0,0,0,0,0,0,79 199 151
+sample_00685,bridges,10,182 210 245,584,1,1,"inconsistent sheet direction,abnormally thick fill",0,26,1,0,125,1,0,349,1,0,0,0,0,0,0,181 217 244
+sample_00846,puncture,1,221 94 274,73,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,221 94 274
+sample_00846,puncture,2,250 146 251,45,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,250 146 251
+sample_00846,puncture,3,167 90 271,62,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,167 90 271
+sample_00846,puncture,4,226 58 268,34,1,1,weak CT direction,0,0,0,12,0,0,17,0,1,17,0,1,0,0,0,226 58 268
+sample_00846,puncture,5,251 36 75,43,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,251 36 75
+sample_00846,puncture,6,238 103 231,57,1,1,scan and label directions disagree,0,0,0,6,0,0,38,2,1,37,0,1,0,0,0,238 103 231
+sample_00846,puncture,7,162 50 233,46,1,1,,0,0,0,20,0,1,27,3,1,26,0,1,26,0,1,162 50 233
+sample_00846,puncture,8,281 87 283,34,1,1,,0,0,0,21,0,1,24,2,1,24,0,1,24,0,1,281 87 283
+sample_00846,puncture,9,210 129 266,68,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,210 129 266
+sample_00846,puncture,10,286 105 96,82,1,1,,0,0,0,6,0,0,70,12,1,66,1,1,66,1,1,286 105 96
+sample_00846,bridges,1,84 68 272,277,1,1,large region,0,0,0,0,60,0,0,18444,1,0,0,0,0,0,0,83 71 270
+sample_00846,bridges,2,56 50 257,358,1,1,large region,0,0,0,0,116,1,0,14353,1,0,0,0,0,0,0,55 54 254
+sample_00846,bridges,3,251 166 279,400,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,88,0,0,670,1,0,0,0,0,0,0,254 159 280
+sample_00846,bridges,4,227 91 156,762,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,86,0,0,1153,1,0,0,0,0,0,0,222 96 153
+sample_00846,bridges,5,197 58 167,942,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,265,1,0,1477,1,0,0,0,0,0,0,196 63 164
+sample_00846,bridges,6,154 48 182,575,1,1,"inconsistent sheet direction,weak CT direction,abnormally thick fill",0,0,0,0,98,1,0,968,1,0,0,0,0,0,0,151 54 177
+sample_00846,bridges,7,232 68 199,476,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,234 61 203
+sample_00846,bridges,8,76 96 294,384,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,109,0,0,541,1,0,0,0,0,0,0,75 103 291
+sample_00846,bridges,9,142 73 276,736,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,176,1,0,974,1,0,0,0,0,0,0,145 68 278
+sample_00846,bridges,10,285 33 112,495,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,282 39 109
+sample_00523,puncture,1,196 165 237,40,1,1,,1,0,0,11,0,0,29,0,1,29,0,1,29,0,1,196 165 237
+sample_00523,puncture,2,251 250 143,45,1,1,,0,0,0,1,0,0,24,0,1,23,0,1,23,0,1,251 250 143
+sample_00523,puncture,3,79 250 45,41,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79 250 45
+sample_00523,puncture,4,132 80 255,36,1,1,,0,0,0,19,0,1,19,0,1,19,0,1,19,0,1,132 80 255
+sample_00523,puncture,5,124 239 192,68,1,1,scan and label directions disagree,0,0,0,11,0,0,59,12,1,57,0,1,0,0,0,124 239 192
+sample_00523,puncture,6,87 50 262,42,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,87 50 262
+sample_00523,puncture,7,192 231 159,45,1,1,,0,0,0,3,0,0,29,1,1,29,0,1,29,0,1,192 231 159
+sample_00523,puncture,8,274 210 109,34,1,1,,0,0,0,17,0,1,34,14,1,30,0,1,30,0,1,274 210 109
+sample_00523,puncture,9,30 284 180,46,1,1,,0,0,0,19,0,1,29,0,1,29,0,1,29,0,1,30 284 180
+sample_00523,puncture,10,84 180 136,66,1,1,,0,0,0,20,0,0,64,20,1,55,3,1,55,3,1,84 180 136
+sample_00752,puncture,1,180 129 165,44,1,1,,0,0,0,14,0,0,29,2,1,29,0,1,29,0,1,180 129 165
+sample_00752,puncture,2,292 214 233,69,1,1,,0,0,0,12,0,0,68,8,1,55,0,1,55,0,1,292 214 233
+sample_00752,puncture,3,192 207 125,55,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,192 207 125
+sample_00752,puncture,4,246 290 107,56,1,1,,0,0,0,12,0,0,31,0,1,31,0,1,31,0,1,246 290 107
+sample_00752,puncture,5,235 242 147,49,1,1,,0,0,0,2,0,0,42,1,1,40,0,1,40,0,1,235 242 147
+sample_00752,puncture,6,98 142 106,37,1,1,,0,0,0,19,0,1,22,0,1,22,0,1,22,0,1,98 142 106
+sample_00752,puncture,7,144 29 61,55,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,144 29 61
+sample_00752,puncture,8,50 162 261,58,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50 162 261
+sample_00752,puncture,9,93 193 120,73,1,1,scan and label directions disagree,0,0,0,6,0,0,46,0,1,45,0,1,0,0,0,93 193 120
+sample_00752,puncture,10,44 265 227,48,1,1,,0,0,0,17,0,1,29,0,1,28,0,1,28,0,1,44 265 227
+sample_00752,bridges,1,226 127 125,305,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,225 124 130
+sample_00752,bridges,2,58 286 120,799,1,1,"inconsistent sheet direction,scan and label directions disagree",0,0,0,0,12,1,0,26,1,0,0,0,0,0,0,59 291 113
+sample_00752,bridges,3,130 117 180,871,1,1,"inconsistent sheet direction,abnormally thick fill",0,19,0,0,152,0,0,4021,1,0,0,0,0,0,0,132 113 184
+sample_00752,bridges,4,122 291 257,257,1,1,large region,0,0,0,0,96,0,0,9711,1,0,0,0,0,0,0,121 294 252
+sample_00752,bridges,5,203 76 75,587,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,160,0,0,743,1,0,0,0,0,0,0,203 80 70
+sample_00752,bridges,6,46 278 182,350,1,1,touches crop face,0,0,0,0,80,0,0,3070,1,0,0,0,0,0,0,46 274 187
+sample_00752,bridges,7,87 167 229,369,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,57,1,0,4388,1,0,0,0,0,0,0,85 170 224
+sample_00752,bridges,8,229 269 238,534,1,1,"inconsistent sheet direction,abnormally thick fill",0,1,0,0,124,0,0,910,1,0,0,0,0,0,0,228 273 233
+sample_00752,bridges,9,119 292 216,790,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,99,1,0,949,1,0,0,0,0,0,0,121 289 223
+sample_00752,bridges,10,154 101 40,317,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,38,0,0,246,1,0,0,0,0,0,0,157 96 45
+sample_00013,puncture,1,263 261 67,61,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,263 261 67
+sample_00013,puncture,2,214 113 207,62,1,1,,0,0,0,13,0,0,50,1,1,48,0,1,48,0,1,214 113 207
+sample_00013,puncture,3,287 135 220,59,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,287 135 220
+sample_00013,puncture,4,248 145 230,48,1,1,,0,0,0,16,0,1,34,0,1,33,0,1,33,0,1,248 145 230
+sample_00013,puncture,5,46 200 74,50,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,46 200 74
+sample_00013,puncture,6,251 203 132,47,1,1,,0,0,0,4,0,0,33,7,1,32,0,1,32,0,1,251 203 132
+sample_00013,puncture,7,247 135 181,34,1,1,,1,0,0,22,0,1,33,13,1,27,0,1,27,0,1,247 135 181
+sample_00013,puncture,8,147 55 237,28,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,147 55 237
+sample_00013,puncture,9,284 100 218,35,1,1,no open passage to repair,0,0,0,11,0,1,16,0,1,0,0,0,0,0,0,284 100 218
+sample_00013,puncture,10,134 164 90,49,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,134 164 90
+sample_00013,bridges,1,239 104 273,393,1,1,"inconsistent sheet direction,abnormally thick fill",0,2,0,0,129,0,0,617,1,0,0,0,0,0,0,240 99 268
+sample_00013,bridges,2,257 183 164,399,1,1,touches crop face,0,0,0,0,85,1,0,6920,1,0,0,0,0,0,0,258 187 167
+sample_00013,bridges,3,291 191 110,447,1,1,large region,0,9,0,0,83,0,0,9152,1,0,0,0,0,0,0,288 187 107
+sample_00013,bridges,4,288 132 185,406,1,1,touches crop face,0,0,0,0,81,1,0,7604,1,0,0,0,0,0,0,290 136 189
+sample_00013,bridges,5,220 201 138,315,1,1,large region,0,0,0,0,79,0,0,14401,1,0,0,0,0,0,0,218 204 141
+sample_00013,bridges,6,61 174 96,407,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,76,0,0,696,1,0,0,0,0,0,0,58 179 100
+sample_00013,bridges,7,149 227 77,642,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,150,0,0,800,1,0,0,0,0,0,0,150 223 72
+sample_00013,bridges,8,201 135 186,455,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,41,0,0,415,1,0,0,0,0,0,0,198 141 191
+sample_00013,bridges,9,138 189 110,673,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,89,0,0,826,1,0,0,0,0,0,0,139 184 105
+sample_00013,bridges,10,39 151 98,549,1,1,large region,0,14,1,0,126,0,0,10789,1,0,0,0,0,0,0,43 148 95
+sample_00017,puncture,1,178 194 286,39,1,1,scan and label directions disagree,0,0,0,13,0,0,29,0,1,29,0,1,0,0,0,178 194 286
+sample_00017,puncture,2,120 192 265,39,1,1,,0,0,0,17,0,1,32,1,1,32,0,1,32,0,1,120 192 265
+sample_00017,puncture,3,171 270 191,46,1,1,no open passage to repair,0,0,0,1,0,0,21,0,1,0,0,0,0,0,0,171 270 191
+sample_00017,puncture,4,251 218 273,51,1,1,,0,0,0,22,0,1,29,1,1,29,0,1,29,0,1,251 218 273
+sample_00017,puncture,5,148 206 260,38,1,1,,0,0,0,21,0,1,33,0,1,33,0,1,33,0,1,148 206 260
+sample_00017,puncture,6,170 291 260,79,1,1,,0,0,0,6,0,0,63,2,1,62,0,1,62,0,1,170 291 260
+sample_00017,puncture,7,230 170 294,49,1,1,,0,0,0,8,0,0,35,0,1,35,0,1,35,0,1,230 170 294
+sample_00017,puncture,8,45 199 204,40,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45 199 204
+sample_00017,puncture,9,161 243 222,50,1,1,,0,0,0,23,0,1,39,1,1,37,0,1,37,0,1,161 243 222
+sample_00017,puncture,10,129 254 186,29,1,1,,0,0,0,16,0,1,22,0,1,20,0,1,20,0,1,129 254 186
+sample_00017,bridges,1,28 187 251,441,1,1,large region,0,1,0,0,195,0,0,16354,1,0,0,0,0,0,0,29 184 248
+sample_00017,bridges,2,214 243 194,302,1,1,large region,0,5,0,0,98,1,0,16134,1,0,0,0,0,0,0,213 242 191
+sample_00017,bridges,3,199 237 226,845,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,6,0,0,110,0,0,994,1,0,0,0,0,0,0,200 243 233
+sample_00017,bridges,4,265 278 159,256,1,1,large region,0,0,0,0,59,0,0,17881,1,0,0,0,0,0,0,266 281 163
+sample_00017,bridges,5,67 204 233,273,1,1,large region,0,0,0,0,85,1,0,16655,1,0,0,0,0,0,0,66 207 235
+sample_00017,bridges,6,265 217 191,280,1,1,large region,0,0,0,0,166,1,0,17072,1,0,0,0,0,0,0,263 216 188
+sample_00017,bridges,7,238 290 272,364,1,1,touches crop face,0,0,0,0,106,0,0,4210,1,0,0,0,0,0,0,239 294 275
+sample_00017,bridges,8,124 289 285,605,1,1,"inconsistent sheet direction,abnormally thick fill",0,11,0,0,145,0,0,1179,1,0,0,0,0,0,0,123 283 282
+sample_00017,bridges,9,61 184 259,400,1,1,large region,0,17,0,0,152,1,0,13545,1,0,0,0,0,0,0,64 179 257
+sample_00017,bridges,10,219 216 214,293,1,1,large region,0,0,0,0,63,0,0,16120,1,0,0,0,0,0,0,220 219 217
+sample_00005,puncture,1,55 236 54,74,1,1,,0,0,0,14,0,0,66,0,1,60,0,1,60,0,1,55 236 54
+sample_00005,puncture,2,210 275 104,53,1,1,,0,0,0,14,0,0,53,0,1,49,0,1,49,0,1,210 275 104
+sample_00005,puncture,3,108 219 250,44,1,1,,0,0,0,13,0,0,27,0,1,27,0,1,27,0,1,108 219 250
+sample_00005,puncture,4,97 204 191,49,1,1,,0,0,0,12,0,0,40,0,1,37,0,1,37,0,1,97 204 191
+sample_00005,puncture,5,145 188 90,57,1,1,,0,0,0,22,0,0,47,0,1,44,0,1,44,0,1,145 188 90
+sample_00005,puncture,6,195 131 225,43,1,1,scan and label directions disagree,0,0,0,13,0,0,32,0,1,32,0,1,0,0,0,195 131 225
+sample_00005,puncture,7,36 170 159,71,1,1,,0,0,0,7,0,0,63,0,1,59,0,1,59,0,1,36 170 159
+sample_00005,puncture,8,77 118 282,83,1,1,,0,0,0,5,0,0,55,1,1,54,0,1,54,0,1,77 118 282
+sample_00005,puncture,9,71 194 118,65,1,1,,0,0,0,12,0,0,46,0,1,46,0,1,46,0,1,71 194 118
+sample_00005,puncture,10,188 209 284,57,1,1,,0,0,0,6,0,0,43,1,1,42,0,1,42,0,1,188 209 284
+sample_00005,bridges,1,62 185 78,866,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,1,0,0,102,1,0,338,1,0,0,0,0,0,0,63 176 78
+sample_00005,bridges,2,187 291 271,425,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,2,0,0,110,0,0,443,1,0,0,0,0,0,0,186 284 272
+sample_00005,bridges,3,288 94 163,317,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,94,1,0,416,1,0,0,0,0,0,0,286 100 162
+sample_00005,bridges,4,261 89 27,655,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,119,0,0,472,1,0,0,0,0,0,0,261 80 27
+sample_00005,bridges,5,263 229 58,281,1,1,touches crop face,0,0,0,0,135,0,0,5144,1,0,0,0,0,0,0,264 224 58
+sample_00005,bridges,6,129 60 78,338,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,126 67 78
+sample_00005,bridges,7,101 52 31,519,1,1,"inconsistent sheet direction,abnormally thick fill",0,1,0,0,181,0,0,539,1,0,0,0,0,0,0,102 45 31
+sample_00005,bridges,8,230 285 61,765,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,0,0,0,130,0,0,356,1,0,0,0,0,0,0,229 276 61
+sample_00005,bridges,9,246 143 109,527,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,0,0,0,170,1,0,537,1,0,0,0,0,0,0,246 152 108
+sample_00005,bridges,10,85 80 275,641,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,202,0,0,841,1,0,0,0,0,0,0,84 86 273
+sample_00800,puncture,1,234 152 132,31,1,1,,0,0,0,17,0,1,24,1,1,24,0,1,24,0,1,234 152 132
+sample_00800,puncture,2,90 83 39,40,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,90 83 39
+sample_00800,puncture,3,238 185 165,74,1,1,scan and label directions disagree,0,0,0,11,0,0,74,8,1,59,0,1,0,0,0,238 185 165
+sample_00800,puncture,4,75 292 246,48,1,1,,0,0,0,25,0,1,39,0,1,36,0,1,36,0,1,75 292 246
+sample_00800,puncture,5,146 272 186,52,1,1,,0,0,0,4,0,0,52,10,1,40,0,1,40,0,1,146 272 186
+sample_00800,puncture,6,117 294 242,50,1,1,scan and label directions disagree,0,0,0,1,0,0,40,0,1,40,0,1,0,0,0,117 294 242
+sample_00800,puncture,7,45 179 176,59,1,1,,0,0,0,18,0,0,41,0,1,40,0,1,40,0,1,45 179 176
+sample_00800,puncture,8,127 230 158,48,1,1,,1,0,0,16,0,0,47,26,1,40,0,1,40,0,1,127 230 158
+sample_00800,puncture,9,119 103 115,55,1,1,,0,0,0,14,0,0,44,2,1,36,0,1,36,0,1,119 103 115
+sample_00800,puncture,10,234 290 217,60,1,1,scan and label directions disagree,0,0,0,17,0,0,29,0,1,0,0,0,0,0,0,234 290 217
+sample_00800,bridges,1,182 274 205,304,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,182 277 200
+sample_00800,bridges,2,178 167 145,533,1,1,"inconsistent sheet direction,scan and label directions disagree",0,0,0,0,16,1,0,20,1,0,0,0,0,0,0,178 172 138
+sample_00800,bridges,3,187 94 69,686,1,1,"inconsistent sheet direction,abnormally thick fill",0,1,0,0,113,0,0,690,1,0,0,0,0,0,0,184 101 64
+sample_00800,bridges,4,102 285 215,252,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,103 281 219
+sample_00800,bridges,5,55 255 193,676,1,1,"inconsistent sheet direction,abnormally thick fill",0,3,0,0,111,1,0,825,1,0,0,0,0,0,0,56 260 186
+sample_00800,bridges,6,39 272 213,532,1,1,"inconsistent sheet direction,scan and label directions disagree",0,0,0,0,10,0,0,70,1,0,0,0,0,0,0,36 277 208
+sample_00800,bridges,7,218 260 198,380,1,1,touches crop face,0,1,0,0,137,0,0,4739,1,0,0,0,0,0,0,220 263 193
+sample_00800,bridges,8,162 297 227,505,1,1,"inconsistent sheet direction,abnormally thick fill",0,1,0,0,120,0,0,934,1,0,0,0,0,0,0,162 293 232
+sample_00800,bridges,9,32 288 249,430,1,1,large region,0,0,0,0,97,0,0,15486,1,0,0,0,0,0,0,33 283 252
+sample_00800,bridges,10,143 156 140,783,1,1,"inconsistent sheet direction,weak CT direction,scan and label directions disagree",0,0,0,0,8,0,0,44,1,0,0,0,0,0,0,142 152 148
+sample_00111,puncture,1,257 226 96,26,1,1,,0,0,0,19,0,1,22,21,1,19,0,1,19,0,1,257 226 96
+sample_00111,puncture,2,27 206 221,36,1,1,,0,0,0,7,0,0,21,0,1,21,0,1,21,0,1,27 206 221
+sample_00111,puncture,3,170 260 256,51,1,1,,0,0,0,12,0,0,39,0,1,37,0,1,37,0,1,170 260 256
+sample_00111,puncture,4,291 69 208,72,1,1,,0,0,0,7,0,0,40,0,1,40,0,1,40,0,1,291 69 208
+sample_00111,puncture,5,228 77 179,53,1,1,,0,0,0,33,0,1,47,1,1,46,0,1,46,0,1,228 77 179
+sample_00111,puncture,6,162 197 86,63,1,1,,0,0,0,5,0,0,63,0,1,53,0,1,53,0,1,162 197 86
+sample_00111,puncture,7,160 43 148,46,1,1,,1,0,0,31,0,1,35,1,1,32,0,1,32,0,1,160 43 148
+sample_00111,puncture,8,26 272 212,46,1,1,,0,0,0,2,0,0,38,0,1,38,0,1,38,0,1,26 272 212
+sample_00111,puncture,9,131 262 83,30,1,1,,0,0,0,10,0,1,15,0,1,15,0,1,15,0,1,131 262 83
+sample_00111,puncture,10,113 223 146,31,1,1,,0,0,0,18,0,1,23,0,1,23,0,1,23,0,1,113 223 146
+sample_00111,bridges,1,32 243 249,242,1,1,large region,0,0,0,0,78,0,0,8326,1,0,0,0,0,0,0,31 240 246
+sample_00111,bridges,2,202 268 251,344,1,1,large region,0,6,0,0,160,0,0,19901,1,0,0,0,0,0,0,201 271 254
+sample_00111,bridges,3,239 89 276,286,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,83,1,0,588,1,0,0,0,0,0,0,238 85 273
+sample_00111,bridges,4,56 157 263,285,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,68,0,0,504,1,0,0,0,0,0,0,54 152 260
+sample_00111,bridges,5,143 272 212,611,1,1,touches crop face,0,2,0,0,119,0,0,7194,1,0,0,0,0,0,0,144 267 207
+sample_00111,bridges,6,167 163 211,185,1,1,large region,0,0,0,0,61,1,0,17718,1,0,0,0,0,0,0,168 166 214
+sample_00111,bridges,7,197 101 270,317,1,1,large region,0,2,0,0,115,0,0,9012,1,0,0,0,0,0,0,196 97 266
+sample_00111,bridges,8,282 285 213,668,1,1,large region,0,3,0,0,131,0,0,19068,1,0,0,0,0,0,0,279 282 210
+sample_00111,bridges,9,196 217 128,516,1,1,large region,0,11,0,0,161,1,0,20977,1,0,0,0,0,0,0,197 220 131
+sample_00111,bridges,10,57 288 183,524,1,1,large region,0,0,0,0,83,1,0,9899,1,0,0,0,0,0,0,57 284 180
+sample_00805,puncture,1,256 71 135,49,1,1,,0,0,0,12,0,0,37,0,1,36,0,1,36,0,1,256 71 135
+sample_00805,puncture,2,157 156 210,38,1,1,,0,0,0,18,0,1,25,3,1,25,0,1,25,0,1,157 156 210
+sample_00805,puncture,3,78 136 43,30,1,1,"weak CT direction,scan and label directions disagree",0,0,0,13,0,1,20,0,1,20,0,1,0,0,0,78 136 43
+sample_00805,puncture,4,140 45 114,53,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,140 45 114
+sample_00805,puncture,5,185 57 163,45,1,1,weak CT direction,0,0,0,29,0,1,37,0,1,37,0,1,0,0,0,185 57 163
+sample_00805,puncture,6,61 158 166,61,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61 158 166
+sample_00805,puncture,7,97 67 70,37,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,97 67 70
+sample_00805,puncture,8,92 125 83,60,1,1,"weak CT direction,scan and label directions disagree",0,0,0,7,0,0,60,7,1,54,0,1,0,0,0,92 125 83
+sample_00805,puncture,9,76 184 40,58,1,1,,0,0,0,6,0,0,54,19,1,49,1,1,49,1,1,76 184 40
+sample_00805,puncture,10,43 117 189,65,1,1,,0,0,0,14,0,0,57,15,1,54,0,1,54,0,1,43 117 189
+sample_00805,bridges,1,114 166 100,702,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,115 158 97
+sample_00805,bridges,2,209 97 268,446,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,82,1,0,739,1,0,0,0,0,0,0,206 92 265
+sample_00805,bridges,3,289 42 217,594,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,64,0,0,288,1,0,0,0,0,0,0,286 35 214
+sample_00805,bridges,4,193 120 226,789,1,1,"inconsistent sheet direction,abnormally thick fill",0,18,1,0,57,0,0,192,1,0,0,0,0,0,0,187 113 223
+sample_00805,bridges,5,215 94 184,727,1,1,"inconsistent sheet direction,scan and label directions disagree",0,0,0,0,2,0,0,66,1,0,0,0,0,0,0,210 88 184
+sample_00805,bridges,6,273 88 193,896,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,157,1,0,535,1,0,0,0,0,0,0,274 97 194
+sample_00805,bridges,7,295 110 110,937,1,1,"inconsistent sheet direction,abnormally thick fill",0,1,0,0,159,0,0,680,1,0,0,0,0,0,0,292 103 107
+sample_00805,bridges,8,41 116 96,1194,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,2,0,0,126,1,0,413,1,0,0,0,0,0,0,44 125 96
+sample_00805,bridges,9,256 60 269,381,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,111,1,0,653,1,0,0,0,0,0,0,255 55 266
+sample_00805,bridges,10,241 79 192,366,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,111,0,0,661,1,0,0,0,0,0,0,243 85 192
+sample_00216,puncture,1,205 84 279,70,1,1,scan and label directions disagree,0,0,0,22,0,0,54,0,1,51,0,1,0,0,0,205 84 279
+sample_00216,puncture,2,74 66 185,64,1,1,,0,0,0,8,0,0,59,2,1,48,0,1,48,0,1,74 66 185
+sample_00216,puncture,3,266 157 256,45,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,266 157 256
+sample_00216,puncture,4,97 50 276,57,1,1,scan and label directions disagree,0,0,0,5,0,0,49,0,1,48,0,1,0,0,0,97 50 276
+sample_00216,puncture,5,182 192 262,29,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,182 192 262
+sample_00216,puncture,6,62 27 179,62,1,1,,0,0,0,8,0,0,55,2,1,52,0,1,52,0,1,62 27 179
+sample_00216,puncture,7,106 45 171,37,1,1,,0,0,0,23,0,1,34,5,1,30,0,1,30,0,1,106 45 171
+sample_00216,puncture,8,212 150 218,45,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,212 150 218
+sample_00216,puncture,9,227 171 285,58,1,1,,0,0,0,16,0,0,50,0,1,50,0,1,50,0,1,227 171 285
+sample_00216,puncture,10,210 159 251,62,1,1,,0,0,0,14,0,0,40,0,1,40,0,1,40,0,1,210 159 251
+sample_00216,bridges,1,106 94 237,740,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,124,0,0,711,1,0,0,0,0,0,0,107 89 243
+sample_00216,bridges,2,83 129 253,280,1,1,large region,0,7,0,0,60,0,0,8852,1,0,0,0,0,0,0,85 126 258
+sample_00216,bridges,3,31 70 226,1254,1,1,scan and label directions disagree,0,0,0,0,12,0,0,48,1,0,48,1,0,0,0,30 76 220
+sample_00216,bridges,4,183 73 251,687,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,182 76 245
+sample_00216,bridges,5,40 27 260,379,1,1,large region,0,16,1,0,115,1,0,10388,1,0,0,0,0,0,0,40 30 257
+sample_00216,bridges,6,294 67 290,640,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,294 72 285
+sample_00216,bridges,7,194 127 226,498,1,1,"inconsistent sheet direction,scan and label directions disagree",0,0,0,0,6,0,0,24,1,0,0,0,0,0,0,197 124 233
+sample_00216,bridges,8,220 55 180,593,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,219 58 173
+sample_00216,bridges,9,129 31 263,342,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,88,1,0,559,1,0,0,0,0,0,0,130 28 268
+sample_00216,bridges,10,191 213 283,409,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,190 217 278
+sample_00274,puncture,1,273 259 158,52,1,1,,0,0,0,10,0,0,42,0,1,40,0,1,40,0,1,273 259 158
+sample_00274,puncture,2,259 210 224,39,1,1,scan and label directions disagree,0,0,0,14,0,0,36,0,1,32,0,1,0,0,0,259 210 224
+sample_00274,puncture,3,177 208 252,68,1,1,"weak CT direction,scan and label directions disagree",0,0,0,6,0,0,64,2,1,56,0,1,0,0,0,177 208 252
+sample_00274,puncture,4,203 255 236,78,1,1,"weak CT direction,scan and label directions disagree",0,0,0,8,0,0,40,4,1,40,0,1,0,0,0,203 255 236
+sample_00274,puncture,5,37 243 157,47,1,1,,0,0,0,7,0,0,37,1,1,36,0,1,36,0,1,37 243 157
+sample_00274,puncture,6,119 89 230,49,1,1,"weak CT direction,scan and label directions disagree",0,0,0,20,0,1,42,0,1,41,0,1,0,0,0,119 89 230
+sample_00274,puncture,7,207 274 83,83,1,1,,0,0,0,5,0,0,83,0,1,70,0,1,70,0,1,207 274 83
+sample_00274,puncture,8,87 287 149,46,1,1,scan and label directions disagree,0,0,0,3,0,0,29,0,1,29,0,1,0,0,0,87 287 149
+sample_00274,puncture,9,168 210 157,55,1,1,,0,0,0,9,0,0,50,6,1,43,0,1,43,0,1,168 210 157
+sample_00274,puncture,10,162 102 257,60,1,1,,0,0,0,6,0,0,46,0,1,44,0,1,44,0,1,162 102 257
+sample_00274,bridges,1,60 251 233,298,1,1,"inconsistent sheet direction,abnormally thick fill",0,4,0,0,114,1,0,525,1,0,0,0,0,0,0,59 256 231
+sample_00274,bridges,2,180 149 35,422,1,1,large region,0,0,0,0,246,1,0,8474,1,0,0,0,0,0,0,181 144 36
+sample_00274,bridges,3,94 88 195,398,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,128,0,0,522,1,0,0,0,0,0,0,95 95 193
+sample_00274,bridges,4,179 297 145,933,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,12,1,0,103,1,0,315,1,0,0,0,0,0,0,179 288 148
+sample_00274,bridges,5,52 223 202,789,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,108,1,0,523,1,0,0,0,0,0,0,53 230 199
+sample_00274,bridges,6,230 211 210,545,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,231 217 207
+sample_00274,bridges,7,267 289 70,473,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,75,0,0,373,1,0,0,0,0,0,0,268 281 73
+sample_00274,bridges,8,124 250 170,600,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,119,0,0,908,1,0,0,0,0,0,0,127 255 168
+sample_00274,bridges,9,205 195 128,372,1,1,"inconsistent sheet direction,abnormally thick fill",0,21,1,0,59,0,0,205,1,0,0,0,0,0,0,207 189 129
+sample_00274,bridges,10,45 238 259,587,1,1,"inconsistent sheet direction,weak CT direction,scan and label directions disagree,abnormally thick fill",0,0,0,0,140,1,0,675,1,0,0,0,0,0,0,46 230 260
+sample_00639,puncture,1,184 61 213,51,1,1,scan and label directions disagree,0,0,0,23,0,1,51,10,1,43,0,1,0,0,0,184 61 213
+sample_00639,puncture,2,45 165 170,33,1,1,,0,0,0,14,0,1,27,1,1,27,0,1,27,0,1,45 165 170
+sample_00639,puncture,3,109 53 76,46,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,109 53 76
+sample_00639,puncture,4,85 240 247,36,1,1,,0,0,0,13,0,0,33,0,1,32,0,1,32,0,1,85 240 247
+sample_00639,puncture,5,154 94 258,71,1,1,no open passage to repair,0,0,0,7,0,0,42,0,1,0,0,0,0,0,0,154 94 258
+sample_00639,puncture,6,167 190 123,25,1,1,,0,0,0,14,0,1,14,0,1,14,0,1,14,0,1,167 190 123
+sample_00639,puncture,7,175 104 175,78,1,1,,0,0,0,6,0,0,56,0,1,53,0,1,53,0,1,175 104 175
+sample_00639,puncture,8,202 129 189,57,1,1,scan and label directions disagree,0,0,0,24,0,0,52,9,1,48,0,1,0,0,0,202 129 189
+sample_00639,puncture,9,174 140 271,58,1,1,,0,0,0,2,0,0,41,1,1,39,0,1,39,0,1,174 140 271
+sample_00639,puncture,10,133 291 109,80,1,1,,0,0,0,3,0,0,70,3,1,69,0,1,69,0,1,133 291 109
+sample_00639,bridges,1,123 256 75,521,1,1,"inconsistent sheet direction,abnormally thick fill",0,4,0,0,182,1,0,1186,1,0,0,0,0,0,0,124 262 72
+sample_00639,bridges,2,196 235 33,359,1,1,touches crop face,0,0,0,0,56,1,0,3919,1,0,0,0,0,0,0,197 240 30
+sample_00639,bridges,3,166 283 105,441,1,1,large region,0,4,0,0,162,0,0,15635,1,0,0,0,0,0,0,165 286 102
+sample_00639,bridges,4,86 230 42,427,1,1,touches crop face,0,0,0,0,139,0,0,4525,1,0,0,0,0,0,0,86 234 39
+sample_00639,bridges,5,135 83 230,738,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,86,0,0,606,1,0,0,0,0,0,0,135 90 224
+sample_00639,bridges,6,250 138 295,618,1,1,"inconsistent sheet direction,weak CT direction,abnormally thick fill",0,0,0,0,82,0,0,358,1,0,0,0,0,0,0,250 145 288
+sample_00639,bridges,7,119 108 263,422,1,1,"inconsistent sheet direction,abnormally thick fill",0,1,0,0,76,0,0,456,1,0,0,0,0,0,0,116 115 259
+sample_00639,bridges,8,57 282 34,905,1,1,"inconsistent sheet direction,scan and label directions disagree",0,0,0,0,8,0,0,49,1,0,0,0,0,0,0,57 276 40
+sample_00639,bridges,9,209 98 256,577,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,100,1,0,613,1,0,0,0,0,0,0,210 103 250
+sample_00639,bridges,10,227 273 87,347,1,1,touches crop face,0,0,0,0,93,0,0,7073,1,0,0,0,0,0,0,227 276 83
+sample_00165,puncture,1,49 214 191,59,1,1,"weak CT direction,scan and label directions disagree",0,0,0,7,0,0,37,0,1,37,0,1,0,0,0,49 214 191
+sample_00165,puncture,2,213 209 143,59,1,1,,0,0,0,11,0,0,48,0,1,47,0,1,47,0,1,213 209 143
+sample_00165,puncture,3,48 255 250,59,1,1,,0,0,0,10,0,0,39,0,1,37,0,1,37,0,1,48 255 250
+sample_00165,puncture,4,48 195 101,47,1,1,"weak CT direction,scan and label directions disagree",0,0,0,15,0,0,27,0,1,27,0,1,0,0,0,48 195 101
+sample_00165,puncture,5,191 286 253,66,1,1,weak CT direction,0,0,0,6,0,0,66,12,1,50,0,1,0,0,0,191 286 253
+sample_00165,puncture,6,235 188 179,47,1,1,weak CT direction,0,0,0,10,0,0,44,11,1,37,0,1,0,0,0,235 188 179
+sample_00165,puncture,7,222 212 259,54,1,1,"weak CT direction,scan and label directions disagree",0,0,0,21,0,0,53,15,1,44,0,1,0,0,0,222 212 259
+sample_00165,puncture,8,77 204 103,79,1,1,"weak CT direction,scan and label directions disagree",0,0,0,11,0,0,57,0,1,56,0,1,0,0,0,77 204 103
+sample_00165,puncture,9,176 238 287,47,1,1,"weak CT direction,scan and label directions disagree",0,0,0,11,0,0,45,12,1,37,0,1,0,0,0,176 238 287
+sample_00165,puncture,10,46 251 189,58,1,1,"weak CT direction,scan and label directions disagree",0,0,0,4,0,0,27,0,1,27,0,1,0,0,0,46 251 189
+sample_00165,bridges,1,59 206 46,405,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,73,0,0,446,1,0,0,0,0,0,0,62 199 43
+sample_00165,bridges,2,137 214 167,397,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,50,0,0,277,1,0,0,0,0,0,0,138 207 164
+sample_00165,bridges,3,189 157 237,539,1,1,"inconsistent sheet direction,weak CT direction,abnormally thick fill",0,0,0,0,96,1,0,303,1,0,0,0,0,0,0,188 163 239
+sample_00165,bridges,4,187 256 44,618,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,0,0,0,127,0,0,404,1,0,0,0,0,0,0,187 249 43
+sample_00165,bridges,5,27 155 150,454,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,148,0,0,780,1,0,0,0,0,0,0,28 149 147
+sample_00165,bridges,6,111 287 66,263,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,39,0,0,127,1,0,0,0,0,0,0,111 281 65
+sample_00165,bridges,7,47 212 222,670,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,127,0,0,586,1,0,0,0,0,0,0,47 203 221
+sample_00165,bridges,8,267 191 175,329,1,1,touches crop face,0,0,0,0,132,0,0,8159,1,0,0,0,0,0,0,266 186 174
+sample_00165,bridges,9,292 279 120,425,1,1,touches crop face,0,2,0,0,155,0,0,7194,1,0,0,0,0,0,0,291 274 119
+sample_00165,bridges,10,100 273 272,376,1,1,large region,0,27,1,0,182,1,0,17102,1,0,0,0,0,0,0,101 268 271
+sample_00477,puncture,1,211 171 203,48,1,1,,0,0,0,5,0,0,43,0,1,38,0,1,38,0,1,211 171 203
+sample_00477,puncture,2,223 219 214,55,1,1,,0,0,0,8,0,0,35,0,1,35,0,1,35,0,1,223 219 214
+sample_00477,puncture,3,222 161 102,56,1,1,,0,0,0,10,0,0,56,0,1,46,0,1,46,0,1,222 161 102
+sample_00477,puncture,4,118 196 213,69,1,1,,0,0,0,9,0,0,56,0,1,52,0,1,52,0,1,118 196 213
+sample_00477,puncture,5,159 181 175,81,1,1,"weak CT direction,scan and label directions disagree",0,0,0,10,0,0,81,0,1,81,0,1,0,0,0,159 181 175
+sample_00477,puncture,6,89 176 229,53,1,1,,0,0,0,7,0,0,51,8,1,47,0,1,47,0,1,89 176 229
+sample_00477,puncture,7,145 211 123,51,1,1,,0,0,0,16,0,0,45,13,1,43,0,1,43,0,1,145 211 123
+sample_00477,puncture,8,177 214 156,62,1,1,scan and label directions disagree,0,0,0,15,0,0,60,18,1,52,1,1,0,0,0,177 214 156
+sample_00477,puncture,9,130 177 168,76,1,1,scan and label directions disagree,0,0,0,11,0,0,76,0,1,72,0,1,0,0,0,130 177 168
+sample_00477,puncture,10,130 180 49,70,1,1,,0,0,0,11,0,0,60,18,1,59,2,1,59,2,1,130 180 49
+sample_00477,bridges,1,220 173 170,224,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,94,0,0,466,1,0,0,0,0,0,0,222 177 169
+sample_00477,bridges,2,59 181 121,527,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,3,0,0,124,0,0,540,1,0,0,0,0,0,0,57 189 121
+sample_00477,bridges,3,172 186 142,666,1,1,"inconsistent sheet direction,weak CT direction,abnormally thick fill",0,1,0,0,171,0,0,729,1,0,0,0,0,0,0,173 191 142
+sample_00477,bridges,4,174 196 94,378,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,183,1,0,614,1,0,0,0,0,0,0,174 191 94
+sample_00477,bridges,5,42 168 34,646,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,148,1,0,737,1,0,0,0,0,0,0,42 163 34
+sample_00477,bridges,6,79 185 144,785,1,1,"inconsistent sheet direction,scan and label directions disagree",0,0,0,0,12,0,0,43,1,0,0,0,0,0,0,78 194 143
+sample_00477,bridges,7,111 207 94,739,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,12,1,0,128,1,0,351,1,0,0,0,0,0,0,112 214 94
+sample_00477,bridges,8,147 206 40,617,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,137,0,0,712,1,0,0,0,0,0,0,147 212 40
+sample_00477,bridges,9,217 177 25,508,1,1,"inconsistent sheet direction,weak CT direction,scan and label directions disagree,abnormally thick fill",0,2,0,0,134,1,0,569,1,0,0,0,0,0,0,216 170 25
+sample_00477,bridges,10,146 187 224,597,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,0,0,0,164,0,0,707,1,0,0,0,0,0,0,146 194 224
+sample_00602,puncture,1,226 135 122,44,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,226 135 122
+sample_00602,puncture,2,104 103 108,40,1,1,,0,0,0,20,3,1,22,11,1,22,1,1,22,1,1,104 103 108
+sample_00602,puncture,3,77 278 111,47,1,1,,0,0,0,4,0,0,45,8,1,42,0,1,42,0,1,77 278 111
+sample_00602,puncture,4,68 255 143,42,1,1,,0,0,0,1,0,0,26,0,1,26,0,1,26,0,1,68 255 143
+sample_00602,puncture,5,160 116 97,58,1,1,,1,0,0,20,0,1,26,1,1,26,0,1,26,0,1,160 116 97
+sample_00602,puncture,6,111 254 154,60,1,1,,1,0,0,13,0,0,32,0,1,31,0,1,31,0,1,111 254 154
+sample_00602,puncture,7,237 189 44,38,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,237 189 44
+sample_00602,puncture,8,40 120 185,69,1,1,,1,0,0,7,0,0,59,56,1,58,6,1,58,6,1,40 120 185
+sample_00602,puncture,9,72 83 237,39,1,1,,0,0,0,19,0,1,32,1,1,30,0,1,30,0,1,72 83 237
+sample_00602,puncture,10,287 76 212,58,1,1,,0,0,0,20,0,1,39,0,1,38,0,1,38,0,1,287 76 212
+sample_00602,bridges,1,80 52 249,751,1,1,"inconsistent sheet direction,abnormally thick fill",0,3,0,0,159,0,0,848,1,0,0,0,0,0,0,81 59 255
+sample_00602,bridges,2,132 140 59,977,1,1,"inconsistent sheet direction,abnormally thick fill",0,4,0,0,136,0,0,1191,1,0,0,0,0,0,0,129 134 55
+sample_00602,bridges,3,196 150 37,576,1,1,"inconsistent sheet direction,abnormally thick fill",0,11,0,0,114,0,0,1057,1,0,0,0,0,0,0,197 155 40
+sample_00602,bridges,4,213 85 121,551,1,1,"inconsistent sheet direction,scan and label directions disagree",0,0,0,0,7,1,0,17,1,0,0,0,0,0,0,211 79 117
+sample_00602,bridges,5,249 83 58,646,1,1,"inconsistent sheet direction,scan and label directions disagree",0,0,0,0,6,0,0,24,1,0,0,0,0,0,0,254 88 63
+sample_00602,bridges,6,201 112 97,680,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,67,0,0,476,1,0,0,0,0,0,0,200 103 94
+sample_00602,bridges,7,111 29 21,416,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,35,0,0,195,1,0,0,0,0,0,0,111 36 26
+sample_00602,bridges,8,169 167 30,465,1,1,"inconsistent sheet direction,abnormally thick fill",0,1,0,0,34,0,0,427,1,0,0,0,0,0,0,174 173 34
+sample_00602,bridges,9,253 83 96,914,1,1,"inconsistent sheet direction,abnormally thick fill",0,8,0,0,120,1,0,1092,1,0,0,0,0,0,0,258 86 101
+sample_00602,bridges,10,242 42 195,616,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,68,1,0,948,1,0,0,0,0,0,0,239 38 190
+sample_00160,puncture,1,155 281 240,79,1,1,weak CT direction,0,0,0,7,0,0,64,5,1,62,0,1,0,0,0,155 281 240
+sample_00160,puncture,2,133 182 83,35,1,1,,0,0,0,14,0,1,33,0,1,27,0,1,27,0,1,133 182 83
+sample_00160,puncture,3,66 248 178,48,1,1,,0,0,0,17,0,0,43,6,1,38,1,1,38,1,1,66 248 178
+sample_00160,puncture,4,277 220 147,58,1,1,,0,0,0,9,0,0,49,11,1,49,0,1,49,0,1,277 220 147
+sample_00160,puncture,5,277 182 75,67,1,1,,0,0,0,8,0,0,42,13,1,40,1,1,40,1,1,277 182 75
+sample_00160,puncture,6,246 258 234,40,1,1,,0,0,0,12,0,0,40,8,1,32,0,1,32,0,1,246 258 234
+sample_00160,puncture,7,216 220 147,55,1,1,weak CT direction,1,0,0,21,0,1,47,12,1,42,0,1,0,0,0,216 220 147
+sample_00160,puncture,8,243 251 167,42,1,1,weak CT direction,0,0,0,18,0,0,42,19,1,35,0,1,0,0,0,243 251 167
+sample_00160,puncture,9,230 171 34,71,1,1,,0,0,0,7,0,0,53,7,1,51,0,1,51,0,1,230 171 34
+sample_00160,puncture,10,41 191 122,31,1,1,weak CT direction,0,0,0,22,0,1,30,7,1,29,1,1,0,0,0,41 191 122
+sample_00160,bridges,1,273 293 285,302,1,1,touches crop face,0,1,0,0,120,0,0,3717,1,0,0,0,0,0,0,273 288 286
+sample_00160,bridges,2,221 234 192,317,1,1,touches crop face,0,0,0,0,76,0,0,4834,1,0,0,0,0,0,0,222 229 194
+sample_00160,bridges,3,173 188 71,233,1,1,large region,0,0,0,0,146,0,0,18427,1,0,0,0,0,0,0,172 191 69
+sample_00160,bridges,4,128 263 274,257,1,1,large region,0,0,0,0,162,1,0,9711,1,0,0,0,0,0,0,128 268 274
+sample_00160,bridges,5,183 254 223,330,1,1,large region,0,0,0,0,196,1,0,15055,1,0,0,0,0,0,0,183 251 225
+sample_00160,bridges,6,40 183 74,560,1,1,"inconsistent sheet direction,scan and label directions disagree",0,0,0,0,10,0,0,22,1,0,0,0,0,0,0,40 191 69
+sample_00160,bridges,7,82 223 134,462,1,1,"inconsistent sheet direction,abnormally thick fill",0,18,0,0,147,0,0,1130,1,0,0,0,0,0,0,81 230 131
+sample_00160,bridges,8,89 171 91,359,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,91 166 94
+sample_00160,bridges,9,114 186 109,742,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,188,1,0,999,1,0,0,0,0,0,0,115 181 112
+sample_00160,bridges,10,266 220 111,363,1,1,touches crop face,0,0,0,0,229,0,0,7711,1,0,0,0,0,0,0,266 224 109
+sample_00625,puncture,1,208 223 184,30,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,208 223 184
+sample_00625,puncture,2,58 170 281,53,1,1,,0,0,0,26,0,1,39,0,1,39,0,1,39,0,1,58 170 281
+sample_00625,puncture,3,81 246 197,48,1,1,,0,0,0,28,0,1,43,3,1,41,0,1,41,0,1,81 246 197
+sample_00625,puncture,4,112 236 133,60,1,1,,0,0,0,21,0,0,48,0,1,48,0,1,48,0,1,112 236 133
+sample_00625,puncture,5,165 201 178,46,1,1,scan and label directions disagree,1,0,0,3,0,0,29,3,1,28,0,1,0,0,0,165 201 178
+sample_00625,puncture,6,138 264 109,58,1,1,scan and label directions disagree,0,0,0,7,0,0,35,0,1,35,0,1,0,0,0,138 264 109
+sample_00625,puncture,7,57 103 288,37,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57 103 288
+sample_00625,puncture,8,177 171 165,47,1,1,,0,0,0,1,0,0,28,0,1,28,0,1,28,0,1,177 171 165
+sample_00625,puncture,9,240 240 188,50,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,240 240 188
+sample_00625,puncture,10,54 288 247,38,1,1,no open passage to repair,0,0,0,18,0,1,18,0,1,0,0,0,0,0,0,54 288 247
+sample_00625,bridges,1,294 223 278,422,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,154,0,0,884,1,0,0,0,0,0,0,291 226 283
+sample_00625,bridges,2,206 250 169,716,1,1,"inconsistent sheet direction,abnormally thick fill",0,1,0,0,161,0,0,7363,1,0,0,0,0,0,0,209 247 166
+sample_00625,bridges,3,141 161 268,573,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,32,1,0,420,1,0,0,0,0,0,0,140 157 261
+sample_00625,bridges,4,142 240 153,423,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,48,1,0,610,1,0,0,0,0,0,0,141 235 147
+sample_00625,bridges,5,207 271 296,206,1,1,large region,0,0,0,0,61,0,0,14907,1,0,0,0,0,0,0,208 268 294
+sample_00625,bridges,6,79 295 213,564,1,1,touches crop face,0,0,0,0,145,0,0,4070,1,0,0,0,0,0,0,78 290 210
+sample_00625,bridges,7,102 257 92,559,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,120,0,0,816,1,0,0,0,0,0,0,102 262 95
+sample_00625,bridges,8,174 162 227,512,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,106,0,0,528,1,0,0,0,0,0,0,173 166 232
+sample_00625,bridges,9,185 135 253,553,1,1,touches crop face,0,0,0,0,78,0,0,7467,1,0,0,0,0,0,0,184 132 249
+sample_00625,bridges,10,223 181 233,768,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,133,1,0,936,1,0,0,0,0,0,0,220 184 238
+sample_00576,puncture,1,294 204 44,43,1,1,scan and label directions disagree,0,0,0,5,0,0,33,0,1,33,0,1,0,0,0,294 204 44
+sample_00576,puncture,2,168 243 99,46,1,1,scan and label directions disagree,0,0,0,6,0,0,37,1,1,35,0,1,0,0,0,168 243 99
+sample_00576,puncture,3,113 269 42,68,1,1,,0,0,0,6,0,0,48,10,1,48,3,1,48,3,1,113 269 42
+sample_00576,puncture,4,178 278 94,44,1,1,,0,0,0,19,0,1,25,2,1,24,0,1,24,0,1,178 278 94
+sample_00576,puncture,5,287 294 126,37,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,287 294 126
+sample_00576,puncture,6,277 270 168,69,1,1,,0,0,0,3,0,0,58,0,1,57,0,1,57,0,1,277 270 168
+sample_00576,puncture,7,258 208 92,89,1,1,scan and label directions disagree,0,0,0,2,0,0,84,5,1,71,0,1,0,0,0,258 208 92
+sample_00576,puncture,8,198 245 43,62,1,1,,0,0,0,11,0,0,49,7,1,47,2,1,47,2,1,198 245 43
+sample_00576,puncture,9,30 265 86,91,1,1,,0,0,0,5,0,0,63,0,1,59,0,1,59,0,1,30 265 86
+sample_00576,puncture,10,254 288 39,56,1,1,scan and label directions disagree,0,0,0,6,0,0,31,9,1,31,0,1,0,0,0,254 288 39
+sample_00576,bridges,1,39 292 163,274,1,1,large region,0,0,0,0,73,0,0,12724,1,0,0,0,0,0,0,38 289 166
+sample_00576,bridges,2,108 253 99,723,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,0,0,0,84,0,0,786,1,0,0,0,0,0,0,109 248 104
+sample_00576,bridges,3,59 232 92,443,1,1,large region,0,1,0,0,172,0,0,9784,1,0,0,0,0,0,0,59 235 89
+sample_00576,bridges,4,53 176 22,384,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,93,0,0,837,1,0,0,0,0,0,0,53 171 25
+sample_00576,bridges,5,107 262 140,540,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,0,0,0,39,0,0,247,1,0,0,0,0,0,0,107 255 145
+sample_00576,bridges,6,141 187 33,463,0,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,142 194 29
+sample_00576,bridges,7,102 287 164,548,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,29,0,0,432,1,0,0,0,0,0,0,104 292 158
+sample_00576,bridges,8,84 276 35,504,1,1,"inconsistent sheet direction,weak CT direction,scan and label directions disagree,abnormally thick fill",0,0,0,0,75,1,0,540,1,0,0,0,0,0,0,84 271 40
+sample_00576,bridges,9,117 225 62,613,1,1,"inconsistent sheet direction,abnormally thick fill",0,0,0,0,66,0,0,230,1,0,0,0,0,0,0,118 231 57
+sample_00576,bridges,10,89 198 48,496,1,1,"inconsistent sheet direction,scan and label directions disagree,abnormally thick fill",0,0,0,0,12,1,0,12,1,0,0,0,0,0,0,90 207 45

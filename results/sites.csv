@@ -1,0 +1,297 @@
+crop,candidate,reader_id,center_zyx,interior,size,located_handles,status,reason,added,handle_gain,fine_angle,wide_angle,fine_sheet,wide_sheet,fine_ct,wide_ct,rim_width,edit_width,support
+sample_00052,P001,,293 4 21,0,8,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00137,P001,E08,132 291 13,1,1289,4,review,inconsistent sheet direction | scan and label directions disagree | abnormally thick fill,0,0,63.7598,72.21998,0.52855,0.65386,0.60127,0.57042,5.0,10.0,0.61065
+sample_00137,P002,E10,227 259 172,1,192,1,review,scan and label directions disagree,0,0,57.41554,35.56458,0.86841,0.83984,0.81116,0.79811,3.5,2.5,0.62094
+sample_00137,P003,E09,276 286 301,1,374,3,review,scan and label directions disagree,0,0,43.37067,30.85835,0.80148,0.85729,0.72771,0.70258,4.5,7.0,0.46081
+sample_00140,P001,E13,8 76 310,1,415,1,review,inconsistent sheet direction | scan and label directions disagree,0,0,76.62552,84.62576,0.27501,0.51832,0.6949,0.7537,6.0,10.0,0.5974
+sample_00140,P002,E15,38 163 227,1,253,2,review,inconsistent sheet direction | scan and label directions disagree | abnormally thick fill,0,0,31.70543,21.56679,0.80109,0.78649,0.62485,0.59549,3.0,7.0,0.48414
+sample_00140,P003,E14,39 155 210,1,296,2,review,scan and label directions disagree,0,0,42.41608,30.09392,0.85732,0.86021,0.90776,0.80477,3.5,3.0,0.09527
+sample_00140,P004,,41 146 217,1,111,2,review,scan and label directions disagree,0,0,39.08204,18.66949,0.9078,0.84648,0.80374,0.81759,3.0,3.5,0.15495
+sample_00161,P001,,241 150 175,1,17,2,propose,,16,2,20.80948,2.42241,0.98887,0.99321,0.601,0.75218,3.0,3.0,0.55334
+sample_00184,P001,,42 280 73,1,1649,2,review,scan and label directions disagree | abnormally thick fill,0,0,13.42222,23.36704,0.83848,0.84999,0.64311,0.70107,3.0,10.0,0.27579
+sample_00189,P001,,45 74 241,1,487,1,review,abnormally thick fill,0,0,20.31031,14.5196,0.80137,0.80183,0.88343,0.78179,3.0,7.5,0.65895
+sample_00191,P001,,203 315 296,0,6,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00200,P001,,53 214 15,1,10,2,review,scan and label directions disagree,0,0,3.7336,22.75691,0.9925,0.99027,0.78363,0.50362,3.0,3.05,0.30223
+sample_00202,P001,,33 4 79,0,48,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00219,P001,,230 4 280,0,120,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00226,P001,,138 79 52,1,9,2,review,weak CT direction,0,0,20.21125,18.35318,0.90056,0.91749,0.61093,0.4847,3.0,2.0,0.53034
+sample_00226,P002,E03,153 90 31,1,99,2,review,weak CT direction | scan and label directions disagree,0,0,28.40702,9.03951,0.93223,0.90451,0.51666,0.52537,2.5,2.5,0.66881
+sample_00226,P003,,159 77 53,1,22,1,propose,,20,1,19.5908,14.47008,0.98779,0.9913,0.75102,0.69178,3.0,3.0,0.88338
+sample_00226,P004,,162 75 76,1,20,2,review,weak CT direction,0,0,10.526,13.66744,0.96139,0.94224,0.16251,0.55263,2.5,2.5,0.80128
+sample_00226,P005,,163 79 67,1,93,1,review,weak CT direction | scan and label directions disagree,0,0,30.36421,2.99648,0.9006,0.86425,0.21605,0.42249,2.5,3.0,0.61972
+sample_00226,P006,E02,182 85 55,1,137,2,propose,,93,2,20.40534,15.55131,0.9537,0.95808,0.8024,0.68287,3.0,3.2,0.79737
+sample_00226,P007,E01,183 97 26,1,164,2,propose,,76,2,19.59495,17.94431,0.97032,0.95188,0.71,0.71745,3.0,3.5,0.85899
+sample_00226,P008,,188 104 10,1,66,2,review,scan and label directions disagree,0,0,65.04699,63.18789,0.9301,0.91982,0.81247,0.88537,3.0,3.0,0.33221
+sample_00226,P009,,295 80 97,1,28,1,review,weak CT direction | scan and label directions disagree,0,0,23.07361,24.68304,0.90722,0.91134,0.54118,0.53302,2.5,2.5,0.46039
+sample_00226,P010,,297 75 111,1,68,2,review,scan and label directions disagree,0,0,16.0888,11.5237,0.96456,0.9814,0.56405,0.59867,3.0,3.0,0.164
+sample_00226,P011,,301 63 149,1,53,1,review,weak CT direction | scan and label directions disagree,0,0,68.50016,26.83907,0.99028,0.98772,0.20227,0.16077,3.0,3.5,0.37707
+sample_00232,P001,,295 316 131,0,15,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00244,P001,E22,73 39 107,1,118530,5,hold,large region,0,0,,,,,,,,,
+sample_00250,P001,,13 200 286,1,275,1,propose,,213,1,14.29326,10.99901,0.93031,0.93715,0.78547,0.73294,3.0,5.0,0.09422
+sample_00257,P001,E11,20 6 103,1,125,1,review,inconsistent sheet direction | weak CT direction | scan and label directions disagree,0,0,33.85607,35.21872,0.55288,0.55091,0.28278,0.13379,6.0,8.5,0.6062
+sample_00279,P001,,120 208 302,1,27,1,propose,,9,1,5.19455,6.38614,0.93375,0.96953,0.59853,0.73388,3.0,4.5,0.43999
+sample_00279,P002,,141 236 287,1,37,1,propose,,28,1,1.29451,5.28161,0.93389,0.9699,0.76912,0.69816,3.0,3.5,0.54201
+sample_00279,P003,,181 208 270,1,50,1,review,weak CT direction | scan and label directions disagree,0,0,36.79983,15.20435,0.96052,0.97911,0.28713,0.5978,3.5,4.5,0.74874
+sample_00292,P001,,298 4 104,0,3,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00307,P001,,38 123 4,0,43,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00310,P001,,307 233 210,1,57,1,review,weak CT direction,0,0,19.254,11.65479,0.97166,0.95333,0.41633,0.65693,2.5,2.0,0.5907
+sample_00314,P001,,101 227 82,1,41,1,propose,,37,1,4.30487,2.94479,0.95479,0.98382,0.91405,0.91921,3.5,3.0,0.92977
+sample_00329,P001,,277 35 4,0,22,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00340,P001,E07,283 175 301,1,140,2,review,inconsistent sheet direction | scan and label directions disagree,0,0,82.18543,76.75855,0.55925,0.11159,0.89127,0.75166,6.5,6.0,0.2377
+sample_00340,P002,E06,294 186 288,1,5167,11,review,inconsistent sheet direction | abnormally thick fill,0,0,11.29923,6.61291,0.70363,0.74159,0.80644,0.7357,6.0,13.0,0.45005
+sample_00341,P001,,285 161 24,1,431,1,review,inconsistent sheet direction | scan and label directions disagree | abnormally thick fill,0,0,86.54497,8.51691,0.21755,0.48993,0.56877,0.70739,4.5,14.5,0.25351
+sample_00347,P001,,137 241 129,1,54,1,review,scan and label directions disagree,0,0,22.84761,16.64703,0.83672,0.84073,0.93429,0.8809,5.0,7.0,0.20354
+sample_00347,P002,,176 285 33,1,1327,2,review,inconsistent sheet direction | abnormally thick fill,0,0,18.60864,15.08537,0.6136,0.73669,0.63205,0.69493,4.5,11.0,0.58024
+sample_00353,P001,,246 280 128,1,39,1,propose,,18,1,5.72225,1.00543,0.93146,0.96652,0.78857,0.78776,2.5,4.5,0.76115
+sample_00353,P002,,247 301 128,1,175,1,review,scan and label directions disagree | abnormally thick fill,0,0,31.29682,32.40524,0.88612,0.8944,0.88357,0.66346,2.5,6.0,0.41804
+sample_00363,P001,,135 39 73,1,1351,3,review,inconsistent sheet direction | scan and label directions disagree | abnormally thick fill,0,0,32.81675,23.16799,0.76301,0.73527,0.68076,0.58657,3.5,8.5,0.34302
+sample_00363,P002,,315 110 247,0,257,4,hold,center near crop face,0,0,,,,,,,,,
+sample_00374,P001,E12,305 78 30,1,461,9,propose,,182,9,8.33318,2.41476,0.77768,0.84325,0.80349,0.81109,4.0,7.0,0.67898
+sample_00377,P001,,73 217 315,0,34,3,hold,center near crop face,0,0,,,,,,,,,
+sample_00379,P001,E04,49 274 36,1,1617,15,review,inconsistent sheet direction | abnormally thick fill,0,0,6.69348,7.58257,0.74114,0.81737,0.70339,0.82886,5.5,10.5,0.67495
+sample_00379,P002,E05,125 33 60,1,833,2,review,inconsistent sheet direction | abnormally thick fill,0,0,10.81111,6.23433,0.81918,0.77203,0.68468,0.80363,6.0,12.0,0.57581
+sample_00386,P001,,259 179 296,1,624,1,review,inconsistent sheet direction | abnormally thick fill,0,0,6.57684,4.52282,0.52546,0.73555,0.92865,0.85554,3.0,10.0,0.36342
+sample_00392,P001,,299 31 222,1,1341,1,review,scan and label directions disagree | abnormally thick fill,0,0,59.1333,59.85902,0.93794,0.94087,0.77749,0.90439,3.5,7.5,0.56121
+sample_00408,P001,,89 261 10,1,358,1,review,inconsistent sheet direction | scan and label directions disagree | abnormally thick fill,0,0,80.68381,74.51717,0.55592,0.58098,0.57422,0.65076,3.5,9.5,0.63631
+sample_00409,P001,,220 45 285,1,1073,1,propose,,575,1,5.02102,4.48783,0.84675,0.87007,0.79717,0.86354,4.0,6.0,0.29738
+sample_00416,P001,E19,18 299 10,1,375,6,review,inconsistent sheet direction | scan and label directions disagree | abnormally thick fill,0,0,37.54677,29.58152,0.45137,0.54075,0.91275,0.87921,3.5,11.3,0.67677
+sample_00424,P001,,136 285 56,1,1877,4,review,inconsistent sheet direction | scan and label directions disagree | abnormally thick fill,0,0,73.96693,8.6706,0.30424,0.24809,0.7361,0.78331,5.5,16.0,0.53265
+sample_00425,P001,,242 315 293,0,127,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00446,P001,E16,124 18 15,1,1224,7,review,inconsistent sheet direction | abnormally thick fill,0,0,13.4562,11.97922,0.55858,0.71093,0.83016,0.71789,4.5,14.0,0.60098
+sample_00456,P001,,205 27 301,1,345,1,review,inconsistent sheet direction | scan and label directions disagree | abnormally thick fill,0,0,16.79646,6.68345,0.13254,0.63481,0.85613,0.84022,3.0,12.0,0.28422
+sample_00463,P001,,9 30 280,1,31,1,review,scan and label directions disagree,0,0,23.82577,27.71019,0.91738,0.85012,0.91223,0.79626,3.0,2.5,0.6972
+sample_00466,P001,,7 116 120,1,95,3,propose,,58,3,9.54361,6.36381,0.91449,0.92628,0.9133,0.84688,2.5,5.0,0.03568
+sample_00487,P001,,163 132 79,1,99,1,review,scan and label directions disagree | abnormally thick fill,0,0,21.89078,11.86058,0.74144,0.89141,0.74259,0.81232,3.0,7.0,0.23388
+sample_00487,P002,,211 117 76,1,35,1,review,scan and label directions disagree,0,0,28.8887,11.0138,0.80905,0.9101,0.71877,0.72206,3.5,6.5,0.57161
+sample_00487,P003,,212 120 71,1,70,1,review,abnormally thick fill,0,0,20.94579,10.59559,0.78711,0.89479,0.67501,0.77807,3.0,8.0,0.62345
+sample_00491,P001,,194 240 209,1,21,2,review,scan and label directions disagree,0,0,36.49559,18.87819,0.81812,0.87848,0.79221,0.81131,3.0,4.5,0.30391
+sample_00497,P001,,103 60 251,0,143,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00525,P001,,136 243 311,1,60,1,review,scan and label directions disagree,0,0,13.30231,26.2729,0.91592,0.9077,0.71771,0.70866,3.0,4.5,0.81123
+sample_00536,P001,,67 174 315,0,225,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00556,P001,,61 4 260,0,174,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00559,P001,,125 135 220,1,148,1,hold,no open passage to repair,0,0,20.22195,8.0244,0.89608,0.9254,0.64744,0.62607,3.5,4.5,0.53813
+sample_00567,P001,,70 4 164,0,230,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00612,P001,,223 143 155,1,344,3,review,inconsistent sheet direction | abnormally thick fill,0,0,10.3413,9.81595,0.73191,0.84593,0.8391,0.8364,3.0,8.0,0.44571
+sample_00615,P001,E20,39 312 174,1,142,6,review,inconsistent sheet direction | weak CT direction,0,0,10.75316,0.69138,0.72466,0.76196,0.52925,0.39411,2.5,5.0,0.45702
+sample_00618,P001,,194 86 315,0,40,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00621,P001,,60 22 279,1,22,2,review,scan and label directions disagree,0,0,19.18422,11.97048,0.96969,0.97657,0.82167,0.8298,2.5,2.5,0.02807
+sample_00622,P001,,194 4 182,0,57,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00631,P001,,285 4 306,0,178,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00637,P001,,256 11 4,0,43,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00641,P001,,4 214 36,0,138,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00644,P001,,114 163 4,0,133,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00678,P001,,123 243 72,1,38,2,review,scan and label directions disagree,0,0,11.18831,19.17017,0.94625,0.96194,0.87236,0.88906,2.5,2.5,0.20004
+sample_00678,P002,,131 232 58,1,154,1,propose,,147,1,9.22967,14.95428,0.94364,0.96166,0.88046,0.85065,2.5,2.5,0.89893
+sample_00682,P001,E23,66 283 7,1,707,5,review,inconsistent sheet direction | weak CT direction | scan and label directions disagree | abnormally thick fill,0,0,52.47867,46.40142,0.21611,0.44615,0.66042,0.35228,3.5,10.5,0.41491
+sample_00683,P001,E18,239 63 271,1,105,2,review,weak CT direction | scan and label directions disagree,0,0,63.00659,53.76558,0.87966,0.86499,0.47543,0.48197,3.0,2.5,0.38326
+sample_00683,P002,E17,248 51 264,1,146,3,review,weak CT direction | scan and label directions disagree,0,0,46.58299,51.47669,0.90503,0.90648,0.44594,0.2661,2.5,2.5,0.38847
+sample_00687,P001,E24,15 139 120,1,133,5,review,inconsistent sheet direction | scan and label directions disagree,0,0,42.79079,32.04861,0.68505,0.69,0.86103,0.88208,3.5,5.5,0.10126
+sample_00732,P001,,58 316 193,0,196,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00732,P002,,290 315 72,0,34,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00732,P003,,303 316 272,0,74,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00746,P001,,123 4 22,0,161,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00746,P002,,127 4 114,0,21,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00768,P001,E25,187 264 114,1,35,5,review,scan and label directions disagree,0,0,14.24195,16.85309,0.96663,0.98089,0.89904,0.87677,2.5,2.5,0.02666
+sample_00773,P001,,300 291 300,1,1593,2,review,inconsistent sheet direction | abnormally thick fill,0,0,7.62479,8.62623,0.65195,0.69888,0.81361,0.7365,3.0,12.5,0.57393
+sample_00778,P001,,305 24 304,1,121,1,review,scan and label directions disagree | abnormally thick fill,0,0,15.40088,11.11485,0.77498,0.84852,0.75519,0.76542,3.0,8.0,0.05313
+sample_00786,P001,,83 236 315,0,29,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00796,P001,,163 9 169,1,10,1,review,scan and label directions disagree,0,0,20.90719,15.2521,0.96478,0.91066,0.76776,0.55775,3.0,4.0,0.01479
+sample_00797,P001,,258 272 5,0,66,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00807,P001,,144 194 4,0,4,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00807,P002,,278 194 311,1,51,1,review,scan and label directions disagree,0,0,19.4721,30.18509,0.85954,0.86134,0.78069,0.50122,3.5,5.5,0.72386
+sample_00808,P001,,298 228 315,0,7,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00811,P001,,169 108 4,0,26,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00813,P001,,6 205 315,0,16,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00813,P002,,54 192 315,0,13,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00813,P003,,62 217 315,0,9,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00816,P001,,216 294 306,1,34,1,propose,,7,1,6.9304,4.33762,0.95241,0.96884,0.91482,0.86306,3.0,4.0,0.23848
+sample_00821,P001,,71 111 316,0,7,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00821,P002,,104 107 5,0,86,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00821,P003,,112 170 316,0,6,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00821,P004,,148 151 315,0,36,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00821,P005,,185 149 316,0,7,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00821,P006,,193 155 315,0,11,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00821,P007,E30,208 228 138,1,24,4,propose,,19,4,13.9889,9.98052,0.96058,0.97928,0.96244,0.94461,3.0,3.5,0.83108
+sample_00821,P008,,218 237 316,0,7,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00821,P009,,258 158 316,0,6,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00821,P010,,288 109 315,0,49,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00822,P001,,4 85 316,0,8,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00822,P002,,34 54 4,0,15,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00822,P003,,61 78 6,1,55,1,review,inconsistent sheet direction | scan and label directions disagree,0,0,83.30049,82.80087,0.69206,0.715,0.78966,0.7099,3.5,6.0,0.83651
+sample_00822,P004,,76 81 8,1,23,1,review,weak CT direction | scan and label directions disagree,0,0,77.60958,80.6438,0.8605,0.82905,0.1532,0.33322,3.5,5.0,0.76804
+sample_00822,P005,,145 148 4,0,28,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00822,P006,,166 163 3,0,8,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00822,P007,,202 55 315,0,141,3,hold,center near crop face,0,0,,,,,,,,,
+sample_00822,P008,,209 263 8,1,70,1,review,scan and label directions disagree,0,0,87.28284,81.87001,0.89228,0.85911,0.9161,0.81986,2.5,4.5,0.43481
+sample_00822,P009,,214 201 315,0,23,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00822,P010,,274 95 315,0,18,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00822,P011,,311 282 315,0,10,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00823,P001,,132 93 4,0,8,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00823,P002,,134 7 5,0,24,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00823,P003,,166 28 5,0,69,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00823,P004,,214 203 3,0,7,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00823,P005,,236 178 4,0,16,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00823,P006,,299 238 3,0,9,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00823,P007,,312 115 3,0,11,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00824,P001,,80 315 79,0,18,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00824,P002,,166 314 95,0,14,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00826,P001,,246 301 277,1,46,1,propose,,42,1,5.74215,8.37711,0.91675,0.96996,0.83591,0.51978,3.0,4.5,0.65641
+sample_00833,P001,E26,64 21 265,1,120,5,propose,,49,5,11.42594,12.64194,0.93827,0.95145,0.5851,0.69261,3.0,5.5,0.37299
+sample_00833,P002,,284 3 265,0,8,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00835,P001,,22 301 277,1,46,1,propose,,42,1,5.74215,8.38112,0.91675,0.96975,0.83591,0.51978,3.0,4.5,0.65642
+sample_00837,P001,,241 277 24,1,50,1,propose,,8,1,8.13668,8.27075,0.95239,0.97117,0.70936,0.62309,3.0,4.5,0.69805
+sample_00840,P001,,300 307 311,1,138,1,review,scan and label directions disagree | abnormally thick fill,0,0,6.52608,31.93179,0.82858,0.83771,0.65301,0.48884,2.5,5.5,0.60896
+sample_00842,P001,,208 26 34,1,12,1,propose,,8,1,10.6829,6.93824,0.9452,0.94145,0.7301,0.78925,4.0,4.5,0.93299
+sample_00842,P002,,235 310 106,1,9,2,review,scan and label directions disagree,0,0,66.91774,63.05366,0.96493,0.92535,0.69538,0.87313,3.0,3.5,0.6451
+sample_00845,P001,,114 313 246,1,19,1,review,scan and label directions disagree,0,0,38.13984,35.55231,0.88606,0.88001,0.91536,0.93534,2.5,3.5,0.74605
+sample_00852,P001,,108 315 252,0,11,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00852,P002,,298 314 275,0,32,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00853,P001,,6 263 21,1,103,1,review,weak CT direction,0,0,7.4624,7.09558,0.86265,0.85969,0.39187,0.50132,3.5,3.5,0.70028
+sample_00854,P001,,25 96 316,0,7,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00860,P001,,38 143 316,0,6,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00860,P002,,48 160 316,0,4,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00861,P001,,70 53 312,1,38,1,review,scan and label directions disagree,0,0,51.66865,53.19181,0.91692,0.8643,0.8555,0.92949,3.5,5.0,0.846
+sample_00861,P002,,113 175 43,1,74,1,propose,,46,1,9.94563,10.07986,0.89241,0.95388,0.93369,0.92528,3.0,4.5,0.08122
+sample_00862,P001,,75 315 20,0,7,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P002,,96 315 24,0,13,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P003,,117 315 81,0,23,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P004,,118 315 39,0,3,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P005,,141 316 104,0,3,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P006,,143 315 127,0,18,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P007,,164 315 121,0,16,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P008,,175 315 76,0,14,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P009,,183 316 110,0,13,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P010,,191 316 172,0,28,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P011,,202 315 178,0,25,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P012,,212 315 161,0,14,3,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P013,,224 316 110,0,8,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P014,,236 314 206,0,13,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P015,,248 314 18,0,43,7,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P016,,280 316 204,0,4,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P017,,283 315 192,0,24,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P018,,286 315 76,0,12,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00862,P019,,299 315 113,0,20,4,hold,center near crop face,0,0,,,,,,,,,
+sample_00863,P001,,34 25 315,0,15,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00864,P001,,93 29 316,0,3,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00864,P002,,109 7 173,1,62,1,review,scan and label directions disagree,0,0,31.11719,29.53354,0.83869,0.89844,0.89569,0.92227,3.0,2.0,0.77253
+sample_00865,P001,,98 315 248,0,70,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00865,P002,,139 4 179,0,25,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00865,P003,,148 4 249,0,35,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00868,P001,,123 269 121,1,37,2,review,abnormally thick fill,0,0,11.06315,7.84125,0.93001,0.96363,0.91114,0.85041,3.0,6.5,0.60048
+sample_00868,P002,,125 269 125,1,65,1,propose,,5,1,13.99039,7.64779,0.91316,0.9577,0.83616,0.82688,3.0,5.5,0.83718
+sample_00868,P003,,129 4 27,0,11,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00868,P004,,286 93 316,0,6,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00869,P001,,138 316 238,0,5,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00869,P002,,177 315 198,0,19,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00870,P001,,121 188 315,0,44,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00871,P001,,5 128 315,0,33,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00871,P002,,13 197 316,0,31,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00871,P003,,37 32 314,0,68,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00871,P004,,42 127 316,0,7,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00871,P005,,46 182 316,0,66,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00871,P006,,49 100 315,0,9,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00871,P007,,61 164 315,0,37,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00871,P008,,67 134 316,0,8,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00871,P009,,133 101 315,0,14,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00871,P010,,257 315 11,0,20,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00872,P001,,10 109 311,1,38,1,review,weak CT direction | scan and label directions disagree,0,0,49.22323,18.05127,0.94126,0.91331,0.40222,0.23176,3.0,4.0,0.79367
+sample_00872,P002,,173 7 9,1,118,2,review,weak CT direction,0,0,13.40722,14.36498,0.81773,0.79505,0.53885,0.34642,3.5,5.5,0.82286
+sample_00872,P003,,248 315 249,0,7,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00872,P004,,271 315 250,0,7,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00873,P001,,172 314 210,0,125,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00873,P002,,180 315 197,0,13,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00873,P003,,207 312 198,1,37,3,review,weak CT direction,0,0,5.30377,8.69433,0.898,0.87327,0.56865,0.28201,2.5,3.5,0.63332
+sample_00873,P004,,212 315 147,0,106,9,hold,center near crop face,0,0,,,,,,,,,
+sample_00873,P005,,226 4 186,0,12,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00873,P006,,234 314 123,0,183,4,hold,center near crop face,0,0,,,,,,,,,
+sample_00873,P007,,245 315 285,0,65,5,hold,center near crop face,0,0,,,,,,,,,
+sample_00873,P008,,253 315 157,0,19,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00873,P009,,273 315 129,0,3,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00873,P010,,279 4 264,0,33,3,hold,center near crop face,0,0,,,,,,,,,
+sample_00873,P011,,293 4 309,0,19,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00873,P012,,312 5 254,0,74,3,hold,center near crop face,0,0,,,,,,,,,
+sample_00874,P001,,279 10 134,1,11,1,review,scan and label directions disagree,0,0,19.09836,36.41861,0.94589,0.93563,0.6587,0.70635,2.5,4.0,0.71191
+sample_00875,P001,,28 232 315,0,72,5,hold,center near crop face,0,0,,,,,,,,,
+sample_00875,P002,,48 256 315,0,98,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00880,P001,,11 315 76,0,19,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00880,P002,,33 315 152,0,27,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00880,P003,,52 314 161,0,9,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00880,P004,,110 314 40,0,72,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00880,P005,,294 4 208,0,25,4,hold,center near crop face,0,0,,,,,,,,,
+sample_00881,P001,,117 118 249,1,209,1,review,inconsistent sheet direction | scan and label directions disagree | abnormally thick fill,0,0,54.16697,53.34645,0.54862,0.61532,0.55114,0.58756,3.5,8.5,0.30862
+sample_00882,P001,,97 162 4,0,12,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00884,P001,,6 162 251,0,13,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00885,P001,,315 9 198,0,10,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00886,P001,,280 167 6,1,57,1,review,inconsistent sheet direction | weak CT direction | scan and label directions disagree,0,0,82.89795,87.54966,0.77864,0.79734,0.25274,0.35364,3.5,5.5,0.77607
+sample_00886,P002,,281 4 155,0,248,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00888,P001,,69 264 281,1,460,4,review,scan and label directions disagree,0,0,49.49072,40.73279,0.9001,0.8542,0.82781,0.69481,3.0,4.5,0.38664
+sample_00888,P002,,79 236 5,0,49,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00888,P003,,188 129 316,0,15,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00888,P004,,252 221 315,0,38,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00890,P001,,216 73 4,0,74,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00894,P001,,6 224 316,0,7,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00895,P001,E28,75 100 82,1,15,1,propose,,4,1,8.90701,5.07335,0.95513,0.98032,0.64097,0.8262,2.5,3.5,0.22285
+sample_00895,P002,E29,81 279 105,1,14,2,propose,,7,2,9.62314,8.65499,0.91749,0.94454,0.88672,0.85762,2.5,4.5,0.02601
+sample_00895,P003,E27,242 9 203,1,24,1,propose,,22,1,11.92979,4.53792,0.87937,0.92163,0.79481,0.70563,3.0,4.85,0.58048
+sample_00896,P001,,245 315 164,0,28,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00897,P001,,86 315 163,0,81,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00897,P002,,204 5 38,0,106,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00897,P003,,239 315 112,0,55,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00897,P004,,276 315 95,0,51,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00897,P005,,298 315 86,0,61,3,hold,center near crop face,0,0,,,,,,,,,
+sample_00899,P001,,40 316 48,0,14,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00899,P002,,77 316 188,0,13,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00899,P003,,104 315 166,0,37,4,hold,center near crop face,0,0,,,,,,,,,
+sample_00899,P004,,134 314 39,0,21,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00899,P005,,159 314 126,0,148,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00899,P006,,267 5 88,0,19,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00900,P001,,49 293 11,1,32,4,propose,,23,4,4.18197,4.54249,0.95878,0.94988,0.80497,0.81544,3.0,4.45,0.49189
+sample_00900,P002,,299 244 4,0,6,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00901,P001,,96 195 190,1,29,1,propose,,4,1,5.89839,4.09269,0.95706,0.98171,0.92896,0.9403,3.0,3.5,0.66367
+sample_00902,P001,E21,83 313 285,1,346,5,review,inconsistent sheet direction | weak CT direction | scan and label directions disagree | abnormally thick fill,0,0,33.82912,60.60495,0.46226,0.55834,0.31332,0.35976,3.5,7.5,0.14553
+sample_00902,P002,,117 315 310,0,69,3,hold,center near crop face,0,0,,,,,,,,,
+sample_00902,P003,,118 314 207,0,13,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00902,P004,,150 315 269,0,16,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00902,P005,,150 315 292,0,174,4,hold,center near crop face,0,0,,,,,,,,,
+sample_00902,P006,,180 315 263,0,14,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00902,P007,,190 315 270,0,13,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00902,P008,,198 315 240,0,20,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00902,P009,,201 316 277,0,17,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00902,P010,,233 315 251,0,89,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00903,P001,,100 4 270,0,64,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00903,P002,,119 315 256,0,53,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00903,P003,,143 315 81,0,87,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00903,P004,,156 315 85,0,76,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00903,P005,,194 4 178,0,25,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00905,P001,,23 315 243,0,147,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00905,P002,,258 4 244,0,22,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00905,P003,,270 4 107,0,59,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00906,P001,,124 314 123,0,21,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00906,P002,,176 315 146,0,43,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00906,P003,,192 311 145,1,85,1,propose,,12,1,16.10564,16.41792,0.8634,0.84729,0.58755,0.54617,3.0,4.0,0.76377
+sample_00908,P001,,20 183 314,0,205,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00908,P002,,54 108 315,0,75,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00908,P003,,225 147 315,0,26,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00908,P004,,235 141 316,0,21,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00908,P005,,240 137 316,0,9,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00908,P006,,260 102 315,0,13,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00908,P007,,263 307 112,1,204,3,review,inconsistent sheet direction | scan and label directions disagree | abnormally thick fill,0,0,29.4398,23.12804,0.7457,0.8095,0.94426,0.84846,3.0,7.35,0.31338
+sample_00908,P008,,271 113 316,0,39,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00908,P009,,294 79 316,0,10,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00909,P001,,22 188 4,0,54,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00909,P002,,240 46 4,0,9,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00909,P003,,249 210 315,0,33,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00910,P001,E31,28 64 8,1,47,1,propose,,2,1,6.29344,14.43681,0.90089,0.8785,0.64926,0.60228,4.0,5.5,0.70099
+sample_00910,P002,E32,63 67 10,1,19,1,propose,,14,1,5.22371,12.91174,0.97532,0.93753,0.80369,0.69114,3.5,4.5,0.7894
+sample_00910,P003,E33,290 212 10,1,17,2,propose,,6,2,3.31684,4.16796,0.95395,0.93187,0.84529,0.7544,3.0,4.0,0.24237
+sample_00911,P001,,262 4 309,0,137,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00912,P001,,260 109 315,0,38,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00912,P002,,276 114 315,0,66,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00912,P003,,293 123 316,0,20,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00913,P001,,21 4 203,0,33,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00913,P002,,85 4 231,0,68,2,hold,center near crop face,0,0,,,,,,,,,
+sample_00915,P001,,39 78 20,1,76,2,propose,,16,2,2.74635,5.84978,0.94153,0.97395,0.46563,0.65057,3.0,4.5,0.09098
+sample_00915,P002,,45 93 315,0,30,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00915,P003,,122 192 4,0,20,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00916,P001,,26 246 4,0,32,1,hold,center near crop face,0,0,,,,,,,,,
+sample_00916,P002,,34 228 315,0,23,1,hold,center near crop face,0,0,,,,,,,,,

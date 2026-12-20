@@ -1,0 +1,314 @@
+{
+  "real": {
+    "read_scan": 74,
+    "candidates": 296,
+    "interior": 109,
+    "handles_located": 494,
+    "proposed": 32,
+    "pieces": 38,
+    "added": 1808,
+    "b0": 1303,
+    "b1": 571,
+    "b2": 125,
+    "new_b0": 1303,
+    "new_b1": 513,
+    "new_b2": 125,
+    "crops": 152,
+    "crops_edited": 25,
+    "handles_interior": 237,
+    "unreviewed_proposals": 21,
+    "status_counts": {
+      "propose": 32,
+      "review": 75,
+      "hold": 189
+    }
+  },
+  "pilot": {
+    "puncture": {
+      "n": 96,
+      "found": 91,
+      "corrupted": 7217,
+      "slice2d": {
+        "edited": 7,
+        "hits": 10,
+        "extra": 0,
+        "closed": 0
+      },
+      "cross2": {
+        "edited": 90,
+        "hits": 569,
+        "extra": 0,
+        "closed": 5
+      },
+      "all": {
+        "edited": 91,
+        "hits": 5164,
+        "extra": 610,
+        "closed": 91
+      },
+      "geometry": {
+        "edited": 90,
+        "hits": 4786,
+        "extra": 29,
+        "closed": 90
+      },
+      "repair": {
+        "edited": 63,
+        "hits": 3375,
+        "extra": 16,
+        "closed": 63
+      }
+    },
+    "bridges": {
+      "n": 96,
+      "found": 69,
+      "corrupted": 13062,
+      "slice2d": {
+        "edited": 13,
+        "hits": 0,
+        "extra": 738,
+        "closed": 13
+      },
+      "cross2": {
+        "edited": 69,
+        "hits": 0,
+        "extra": 4586,
+        "closed": 3
+      },
+      "all": {
+        "edited": 69,
+        "hits": 0,
+        "extra": 314767,
+        "closed": 68
+      },
+      "geometry": {
+        "edited": 0,
+        "hits": 0,
+        "extra": 0,
+        "closed": 0
+      },
+      "repair": {
+        "edited": 0,
+        "hits": 0,
+        "extra": 0,
+        "closed": 0
+      }
+    }
+  },
+  "test": {
+    "puncture": {
+      "n": 288,
+      "found": 221,
+      "corrupted": 21058,
+      "slice2d": {
+        "edited": 16,
+        "hits": 24,
+        "extra": 0,
+        "closed": 0
+      },
+      "cross2": {
+        "edited": 219,
+        "hits": 1380,
+        "extra": 2,
+        "closed": 12
+      },
+      "all": {
+        "edited": 221,
+        "hits": 11639,
+        "extra": 1077,
+        "closed": 221
+      },
+      "geometry": {
+        "edited": 211,
+        "hits": 10448,
+        "extra": 82,
+        "closed": 211
+      },
+      "repair": {
+        "edited": 153,
+        "hits": 7560,
+        "extra": 60,
+        "closed": 153
+      }
+    },
+    "bridges": {
+      "n": 280,
+      "found": 186,
+      "corrupted": 43062,
+      "slice2d": {
+        "edited": 26,
+        "hits": 0,
+        "extra": 1542,
+        "closed": 22
+      },
+      "cross2": {
+        "edited": 186,
+        "hits": 0,
+        "extra": 11067,
+        "closed": 7
+      },
+      "all": {
+        "edited": 186,
+        "hits": 0,
+        "extra": 736874,
+        "closed": 184
+      },
+      "geometry": {
+        "edited": 0,
+        "hits": 0,
+        "extra": 0,
+        "closed": 0
+      },
+      "repair": {
+        "edited": 0,
+        "hits": 0,
+        "extra": 0,
+        "closed": 0
+      }
+    }
+  },
+  "replication": {
+    "puncture": {
+      "n": 288,
+      "found": 269,
+      "corrupted": 6748,
+      "slice2d": {
+        "edited": 40,
+        "hits": 52,
+        "extra": 0,
+        "closed": 0
+      },
+      "cross2": {
+        "edited": 269,
+        "hits": 2979,
+        "extra": 11,
+        "closed": 197
+      },
+      "all": {
+        "edited": 269,
+        "hits": 5304,
+        "extra": 1293,
+        "closed": 269
+      },
+      "geometry": {
+        "edited": 264,
+        "hits": 4912,
+        "extra": 28,
+        "closed": 264
+      },
+      "repair": {
+        "edited": 193,
+        "hits": 3588,
+        "extra": 17,
+        "closed": 193
+      }
+    },
+    "bridges": {
+      "n": 198,
+      "found": 174,
+      "corrupted": 13034,
+      "slice2d": {
+        "edited": 20,
+        "hits": 0,
+        "extra": 539,
+        "closed": 19
+      },
+      "cross2": {
+        "edited": 174,
+        "hits": 0,
+        "extra": 12433,
+        "closed": 42
+      },
+      "all": {
+        "edited": 174,
+        "hits": 0,
+        "extra": 1417409,
+        "closed": 172
+      },
+      "geometry": {
+        "edited": 0,
+        "hits": 0,
+        "extra": 0,
+        "closed": 0
+      },
+      "repair": {
+        "edited": 0,
+        "hits": 0,
+        "extra": 0,
+        "closed": 0
+      }
+    }
+  },
+  "switch": {
+    "puncture": {
+      "n": 240,
+      "found": 207,
+      "corrupted": 12728,
+      "slice2d": {
+        "edited": 9,
+        "hits": 9,
+        "extra": 0,
+        "closed": 0
+      },
+      "cross2": {
+        "edited": 207,
+        "hits": 2589,
+        "extra": 3,
+        "closed": 49
+      },
+      "all": {
+        "edited": 207,
+        "hits": 8872,
+        "extra": 847,
+        "closed": 207
+      },
+      "geometry": {
+        "edited": 201,
+        "hits": 8137,
+        "extra": 36,
+        "closed": 201
+      },
+      "repair": {
+        "edited": 145,
+        "hits": 5794,
+        "extra": 31,
+        "closed": 145
+      }
+    },
+    "bridges": {
+      "n": 227,
+      "found": 207,
+      "corrupted": 122236,
+      "slice2d": {
+        "edited": 69,
+        "hits": 0,
+        "extra": 506,
+        "closed": 15
+      },
+      "cross2": {
+        "edited": 207,
+        "hits": 0,
+        "extra": 22671,
+        "closed": 68
+      },
+      "all": {
+        "edited": 207,
+        "hits": 0,
+        "extra": 698624,
+        "closed": 207
+      },
+      "geometry": {
+        "edited": 2,
+        "hits": 0,
+        "extra": 76,
+        "closed": 2
+      },
+      "repair": {
+        "edited": 0,
+        "hits": 0,
+        "extra": 0,
+        "closed": 0
+      }
+    }
+  }
+}
